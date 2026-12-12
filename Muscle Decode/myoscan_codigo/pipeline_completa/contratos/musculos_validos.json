@@ -1,3 +1,0 @@
-{"forma_igual": true, "afin_igual": true, "rejilla": "igual", "regiones_aceptadas": ["muslo"], "regiones_rechazadas": [{"region": "pierna", "motivo": "menos de 2 músculos con >= 200 vóxeles en cortes contiguos"}],
- "musculos": [{"codigo": 7101, "nombre": "Vastus Lateralis", "sigla": "VL", "lado": "izquierda", "region": "muslo", "n_vox": 5230, "n_cortes": 9, "valido": true, "motivo": null}],
- "tiempo_segmentacion_s": 84.2}

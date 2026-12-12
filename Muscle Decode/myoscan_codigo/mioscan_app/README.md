@@ -39,16 +39,6 @@ La app tiene cuatro pantallas, en las pestañas de arriba:
 
 Ambos están en `.gitignore`.
 
-## Tests
-
-```bash
-mioscan_app/.venv/bin/python -m pytest mioscan_app/tests -q
-timeout 180 mioscan_app/.venv/bin/python mioscan_app/tests/integracion_gui.py
-```
-
-- `test_app.py` prueba la API Python. Usa un directorio temporal, no toca los resultados ni el historial reales.
-- `integracion_gui.py` abre la ventana real, elige carpeta y segmentación, analiza, comprueba la pantalla de Resultado y el Historial, y termina con código 0 si todo pasa. Necesita pantalla gráfica. Sustituye solo el diálogo nativo de carpeta y fichero, porque no se puede automatizar. Escribe en un directorio de scratchpad, no en la carpeta de la app.
-
 ## Limitaciones
 
 - No se puede cancelar un análisis en curso. Hay que esperar a que termine.

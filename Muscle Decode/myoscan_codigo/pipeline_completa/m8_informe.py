@@ -290,8 +290,7 @@ def _md_confianza(conf):
     L += [f"Qué mide: cuánto se puede fiar uno de la medición (A) o del orden del ranking (B), según factores que se "
           f"pueden comprobar en este informe. Qué no mide: ni probabilidad de enfermedad, ni acierto clínico; no hay datos "
           f"con verdad clínica con los que calibrarlo. Valor entre 0 y 100, con techo en {P['maximo']} (una sola serie, "
-          f"sin calibración). Nivel: baja < {P['umbral_baja']}, alta ≥ {P['umbral_alta']}. Fórmulas y ejemplo a mano: "
-          "`pipeline_completa/CONFIANZA.md`.", "", "### A. Confianza en la medición", ""]
+          f"sin calibración). Nivel: baja < {P['umbral_baja']}, alta ≥ {P['umbral_alta']}. ", "", "### A. Confianza en la medición", ""]
     m = conf["medicion"]
     s = m["serie"]
     if s["valor"] is None:

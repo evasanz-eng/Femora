@@ -3,17 +3,17 @@
 import sys, os, csv, argparse
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
-sys.path.insert(0, "/home/pepe/Escritorio/01_Universidad/Hackthon/work/comparacion")
+sys.path.insert(0, os.path.join(os.path.dirname(AQUI), "comparacion"))
 import numpy as np, nibabel as nib
 import tejidos as tj
 from musclemap_utils import mascara_musculo, es_musculo, HUESOS, tabla_etiquetas, pasar_a_otra_imagen
 
-R = "/home/pepe/Escritorio/01_Universidad/Hackthon/work"
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # carpeta work/
 # alias antiguos de las 4 primeras series; el resto usa el nombre de la carpeta como alias
 ALIAS_PREVIO = {"tk2__MR_TRAT1_TSE_muslo": "tk2_muslo", "tk2__MR_TRAT1_TSE_tibia": "tk2_tibia",
                 "lmna__MR_t1_tse_TRA_448-2": "lmna_448-2", "sma__MR_t1_tse_ax_2_blocs": "sma_blocs"}
 CASOS = {}
-for _c in sorted(os.listdir(f"{R}/nifti")):  # todas las series con salida de MuscleMap
+for _c in sorted(os.listdir(f"{R}/nifti")) if os.path.isdir(f"{R}/nifti") else []:  # todas las series con salida de MuscleMap
     _a = ALIAS_PREVIO.get(_c, _c)
     if os.path.exists(f"{R}/comparacion/musclemap/{_a}/{_a}_dseg.nii.gz"):
         CASOS[_a] = _c

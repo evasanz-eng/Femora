@@ -2,8 +2,6 @@
 
 Prototipo para el reto MuscleDecode (Vall d'Hebron). Dada una serie DICOM de RM T1 de pierna, segmenta los músculos con MuscleMap, mide la fracción de tejido graso por músculo, asigna un grado de infiltración según Perry et al. 2023, aplica un árbol de decisión sobre los patrones publicados y escribe un informe con avisos. Es una herramienta de apoyo en investigación: no es un diagnóstico.
 
-Diseño y decisiones: `ARQUITECTURA.md`, `DECISIONES.md`. Auditorías por fase: `AUDITORIA_fase0_M1-M4.md`, `AUDITORIA_M5-M7.md`.
-
 ## Ejecución
 
 Intérpretes (rutas fijas del entorno):
@@ -13,14 +11,6 @@ Intérpretes (rutas fijas del entorno):
 ~/miniconda3/envs/muscledecode/bin/python -I pipeline_completa/m9_cli.py \
     "<carpeta_dicom>" --alias <alias> --salida <carpeta_salida> [--dseg <dseg_existente>]
 
-# 2. Pruebas unitarias y de sistema (rápidas)
-~/miniconda3/envs/muscledecode/bin/python -I -m pytest pipeline_completa/tests -q -m "not lento"
-
-# 3. Todas las pruebas, incluida la que ejecuta MuscleMap real (~90 s por serie)
-~/miniconda3/envs/muscledecode/bin/python -I -m pytest pipeline_completa/tests -q
-
-# 4. Extremo a extremo sobre todas las series con DICOM (escribe tests/e2e_resultados.md)
-~/miniconda3/envs/muscledecode/bin/python -I pipeline_completa/tests/e2e.py
 ```
 
 Dentro de la CLI, M1 llama a `~/miniconda3/envs/totalseg/bin/python -I` (SimpleITK) y M3 a `~/miniconda3/envs/MuscleMap/bin/mm_segment` (CPU). Sin `--dseg`, M3 ejecuta MuscleMap (~70–90 s). Con `--dseg` reutiliza una segmentación ya hecha; el informe dice si se reutilizó. Ejemplo:
@@ -71,18 +61,7 @@ El alias solo admite letras, números, `_` y `-`. Es el nombre con el que aparec
 | `m8_informe.py` | `informe.md` e `informe.json` | — |
 | `m9_cli.py` | encadena M1–M8 y devuelve el código de salida | — |
 
-Ningún módulo importa a otro `mN`. Los contratos de cada salida están en `contratos/` (ejemplos JSON).
-
-## Pruebas
-
-- `tests/test_m1.py` … `tests/test_m9.py`: unitarias de cada módulo con datos sintéticos y contratos.
-- `tests/test_sistema.py`: geometría (prueba 3), calidad de series poco fiables (prueba 4), lado L/R volteando la imagen y re-segmentando con MuscleMap (prueba 5, `lento`), sensibilidad (6), reproducibilidad byte a byte (8) y privacidad (9). La prueba 7 (árbol) está en `test_m7.py`.
-- `tests/e2e.py`: extremo a extremo sobre las 20 series con DICOM (prueba 10). Resultado en `tests/e2e_resultados.md`.
-- `tests/conftest.py` registra la marca `lento`.
-
-Última ejecución: ver `tests/e2e_resultados.md` (tabla por serie) y la salida de pytest del resumen de Opus.
-
-Ejemplos (salidas reales, sin imagen del paciente): `ejemplos/sma_blocs/` (serie fiable, código 0) y `ejemplos/dmd_tirm_cames/` (DMD T1 TIRM, `dudoso (sin datos suficientes)`, código 20).
+Ningún módulo importa a otro `mN`.
 
 ## Qué NO se ha validado
 

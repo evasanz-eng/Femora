@@ -1,5 +1,0 @@
-{"id": "sma_blocs", "meta": {"origen_grados": "segmentacion", "secuencia": "T1_TSE"},
- "musculos": {"VL": {"derecha": 1, "izquierda": 1}},
- "signos": {"borde_sol_gemelos": null, "target_RF": null, "VL_periferico_centro_respetado": null, "trefoil": null, "AL_hipertrofia": null},
- "regiones_cubiertas": ["muslo"], "dudosos": ["VL.izquierda"], "excluidos": [{"musculo": "TA.derecha", "motivo": "pocos_voxeles"}],
- "variantes": {"menos10": {"VL": {"derecha": 1, "izquierda": 1}}, "mas10": {"VL": {"derecha": 1, "izquierda": 1}}}}
