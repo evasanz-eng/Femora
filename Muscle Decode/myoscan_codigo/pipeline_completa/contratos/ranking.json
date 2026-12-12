@@ -1,0 +1,43 @@
+{
+ "resultado": {
+  "id": "sma_blocs",
+  "conclusion": "ranking",
+  "ranking": [],
+  "incompatibles_con_los_datos": [],
+  "no_evaluables_con_estos_datos": [],
+  "sin_criterios_suficientes": [],
+  "avisos": [],
+  "descargo": ""
+ },
+ "estado_global": "ok",
+ "motivos_global": [],
+ "explicacion": [],
+ "reglas_inaplicables_por_signos": [
+  "C01"
+ ],
+ "fuentes_por_regla": {
+  "C01": [
+   "T2",
+   "TC"
+  ]
+ },
+ "fuente_por_candidata": {
+  "COL6": "T2",
+  "TPM3": "sin criterios"
+ },
+ "sensibilidad_ranking": {
+  "menos10": {
+   "nivel1": [],
+   "igual_que_base": true
+  },
+  "mas10": {
+   "nivel1": [],
+   "igual_que_base": true
+  }
+ },
+ "factores_conclusion": {
+  "n_criterios": 0,
+  "signos_nulos": [],
+  "por_enfermedad": {}
+ }
+}

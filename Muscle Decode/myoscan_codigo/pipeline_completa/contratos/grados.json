@@ -1,0 +1,6 @@
+{"estandar": {"id": "pendiente_P1a", "cita": "", "umbrales_pct": []}, "metrica": "pct_grasa_erosion (si no hay, pct_grasa)",
+ "estado_global": "ok", "motivos_global": [],
+ "musculos": [{"codigo": 7101, "sigla": "VL", "lado": "izquierda", "region": "muslo", "valor_pct": 4.6, "metrica_usada": "pct_grasa_erosion",
+   "estado": "evaluable", "motivo": null, "grado_provisional": 1, "sin_calibrar": true, "grado_menos10": 1, "grado_mas10": 1,
+   "relativo": {"mediana_resto": 4.1, "diferencia_pp": 0.5}}],
+ "sensibilidad": {"menos10": {"n_cambian": 0, "codigos": []}, "mas10": {"n_cambian": 0, "codigos": []}}}

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>myoscan</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="saltar" href="#principal">Ir al contenido</a>
+
+<header class="cab"><div class="cab-in">
+  <div class="marca"><img class="logo" src="logo.svg" alt="" width="40" height="40"><div class="marca-txt">myoscan<small>MuscleDecode · herramienta de apoyo en investigación</small></div></div>
+  <nav role="tablist" aria-label="Pantallas" id="tabs">
+    <button role="tab" id="t-inicio" aria-selected="true" aria-controls="v-inicio" data-vista="inicio" tabindex="0">1 Inicio</button>
+    <button role="tab" id="t-progreso" aria-selected="false" aria-controls="v-progreso" data-vista="progreso" tabindex="-1">2 Progreso</button>
+    <button role="tab" id="t-resultado" aria-selected="false" aria-controls="v-resultado" data-vista="resultado" tabindex="-1">3 Resultado</button>
+    <button role="tab" id="t-historial" aria-selected="false" aria-controls="v-historial" data-vista="historial" tabindex="-1">4 Historial</button>
+  </nav>
+</div></header>
+
+<main id="principal">
+  <div class="banda" id="banda" role="alert" hidden><span class="ico" aria-hidden="true">✖</span><span id="banda-t"></span></div>
+
+  <!-- 1 INICIO -->
+  <section class="vista" id="v-inicio" role="tabpanel" aria-labelledby="t-inicio" tabindex="-1">
+    <div class="tarjeta">
+      <h2>Analizar una serie</h2>
+      <p class="nota" id="modo" role="status" hidden></p>
+      <form class="form" id="form" novalidate>
+        <div class="campo">
+          <label for="carpeta" class="etiq">Carpeta DICOM (una sola serie)</label>
+          <div class="fila">
+            <input type="text" id="carpeta" readonly placeholder="Ninguna carpeta elegida">
+            <button class="btn" type="button" id="b-carpeta">Elegir carpeta…</button>
+          </div>
+          <small>La CLI comprueba que la carpeta contiene una sola serie y rechaza las que tengan varias.</small>
+        </div>
+
+        <div class="campo">
+          <label for="alias" class="etiq">Alias de la serie</label>
+          <input type="text" id="alias" autocomplete="off" spellcheck="false" aria-describedby="alias-ayuda alias-err" aria-invalid="false">
+          <small id="alias-ayuda">Solo letras sin acentos, números, _ y -. No escribas nombre ni fecha del paciente.</small>
+          <p class="error-campo" id="alias-err" aria-live="polite"></p>
+        </div>
+
+        <div class="campo">
+          <span class="etiq" id="l-dseg">Segmentación existente (opcional)</span>
+          <div class="fila">
+            <input type="text" id="dseg" readonly aria-labelledby="l-dseg" placeholder="Sin selección: se ejecuta MuscleMap (unos 70 a 90 s)">
+            <button class="btn" type="button" id="b-dseg">Elegir dseg…</button>
+            <button class="btn" type="button" id="b-quitar-dseg" hidden>Quitar</button>
+          </div>
+        </div>
+
+        <div><button class="btn pri" type="submit" id="b-analizar">Analizar</button></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- 2 PROGRESO -->
+  <section class="vista" id="v-progreso" role="tabpanel" aria-labelledby="t-progreso" tabindex="-1" hidden>
+    <div class="tarjeta">
+      <h2>Progreso <span class="muted" id="prog-alias"></span></h2>
+      <p class="vacio" id="prog-vacio">No hay ningún análisis en curso.</p>
+      <div id="prog-cuerpo" hidden>
+        <p class="nota" style="margin-top:0">La segmentación (M3) tarda unos 70 a 90 s si no se usa una segmentación existente.</p>
+        <p class="resumen" id="prog-resumen" aria-live="polite"></p>
+        <ol class="pasos" id="pasos" aria-label="Pasos del análisis"></ol>
+        <div class="barra" id="barra" role="progressbar" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0" aria-label="Pasos completados"><i id="barra-i"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 RESULTADO -->
+  <section class="vista" id="v-resultado" role="tabpanel" aria-labelledby="t-resultado" tabindex="-1" hidden>
+    <div class="tarjeta" id="res-vacio">
+      <h2>Resultado</h2>
+      <p class="vacio">Todavía no hay ningún análisis. Analiza una serie o abre una del historial.</p>
+    </div>
+
+    <div id="res" hidden>
+      <div id="estado"></div>
+
+      <div class="tarjeta">
+        <h2>Figura para el médico</h2>
+        <img id="figura" class="figura" alt="" hidden>
+        <p class="nota" id="figura-nota">Cortes representativos con los músculos resaltados por grado provisional (escala no calibrada). Las tramas marcan los valores dudosos.</p>
+      </div>
+
+      <div class="rejilla">
+        <div class="pila">
+          <div class="tarjeta"><h2>Calidad de la serie</h2><div id="calidad"></div></div>
+          <div class="tarjeta"><h2>Sensibilidad ±10 %</h2><div id="sens"></div></div>
+        </div>
+        <div class="tarjeta">
+          <h2>Control de la segmentación</h2>
+          <img id="overlay" class="overlay" alt="">
+          <p class="nota" id="overlay-nota">Tres cortes con la máscara superpuesta. Sirve para comprobar a ojo que cada músculo cae donde toca.</p>
+        </div>
+      </div>
+
+      <div class="tarjeta">
+        <h2>Músculos</h2>
+        <div class="filtros" role="group" aria-label="Filtros de la tabla">
+          <label>Región<select id="f-reg"><option value="">Todas</option></select></label>
+          <label>Estado<select id="f-est"><option value="">Todos</option><option value="evaluable">Evaluable</option><option value="dudoso">Dudoso</option><option value="no_evaluable">No evaluable</option></select></label>
+          <label>Grado<select id="f-gra"><option value="">Todos</option><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+          <label>Lado (no verificado)<select id="f-lad"><option value="">Ambos</option><option value="L">L</option><option value="R">R</option></select></label>
+          <label>Buscar<input type="search" id="f-txt" placeholder="Nombre o sigla"></label>
+          <span class="muted" id="f-cuenta" role="status"></span>
+        </div>
+        <div class="tabla-caja" tabindex="0" role="region" aria-label="Tabla de músculos, desplazable">
+          <table>
+            <caption class="muted pie-tabla">* Lado no verificado: el informe no afirma lateralidad. % = grasa con erosión, grado provisional sin calibrar.</caption>
+            <thead><tr><th>Sigla</th><th>Músculo</th><th>Lado*</th><th>Región</th><th class="n">% grasa</th><th>Grado</th><th>Estado</th></tr></thead>
+            <tbody id="tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="tarjeta"><h2>Ranking de candidatas</h2><div id="ranking"></div></div>
+      <div class="tarjeta"><h2>Limitaciones</h2><ul class="lim" id="lim"></ul></div>
+    </div>
+  </section>
+
+  <!-- 4 HISTORIAL -->
+  <section class="vista" id="v-historial" role="tabpanel" aria-labelledby="t-historial" tabindex="-1" hidden>
+    <div class="tarjeta">
+      <h2>Series analizadas</h2>
+      <div class="tabla-caja">
+        <table>
+          <thead><tr><th>Alias</th><th>Estado</th><th class="n">Código</th><th><span class="sr">Acción</span></th></tr></thead>
+          <tbody id="hist"></tbody>
+        </table>
+      </div>
+      <p class="nota">Se guardan alias, estado, código de salida y carpeta de salida. Nunca nombres ni fechas del paciente.</p>
+    </div>
+  </section>
+</main>
+
+<div class="aviso" id="aviso-pie" role="note" aria-label="Aviso obligatorio" hidden><div class="aviso-in"><strong>Aviso.</strong> <span id="aviso"></span></div></div>
+
+<script src="app.js"></script>
+</body>
+</html>
