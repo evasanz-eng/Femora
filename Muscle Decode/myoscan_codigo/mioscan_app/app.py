@@ -11,6 +11,8 @@ import threading
 
 import webview
 
+import exportar as exportacion
+
 # AQUI es donde están los recursos (web/). En el binario PyInstaller __file__ apunta a la carpeta
 # temporal de extracción, así que la raíz se busca subiendo desde la ubicación del ejecutable
 # hasta encontrar la carpeta que contiene pipeline_completa/ (vale myoscan/ o myoscan/dist/).
@@ -183,6 +185,7 @@ class Api:
             codigo = next((h.get("codigo") for h in _leer_historial()
                            if os.path.realpath(h.get("salida") or "") == real), None)
         return {
+            "salida": real,
             "informe": _leer_json(os.path.join(real, "informe.json")),
             "codigo": codigo,
             "overlay": _png_b64(os.path.join(real, "overlay.png")),
@@ -190,6 +193,15 @@ class Api:
             "ranking": _leer_json_o_none(os.path.join(real, "ranking.json")),
             "grados": _leer_json_o_none(os.path.join(real, "grados.json")),
         }
+
+    @_seguro
+    def exportar(self, salida):
+        if not _dentro(salida, RESULTADOS) or not os.path.isdir(salida):
+            raise ValueError("la salida debe ser una carpeta dentro de resultados/")
+        r = webview.windows[0].create_file_dialog(webview.FileDialog.FOLDER)
+        if not r:
+            return {"rutas": []}
+        return {"rutas": exportacion.exportar(os.path.realpath(salida), r[0])}
 
     @_seguro
     def historial(self):

@@ -81,6 +81,7 @@
         return { informe: v[0], ranking: v[1], grados: v[2], codigo: EJEMPLOS[dir], overlay: BASE + dir + '/overlay.png' };
       });
     },
+    exportar: function () { return Promise.resolve({ error: 'Abre la app con pywebview para exportar.' }); },
     historial: function () {
       var claves = Object.keys(EJEMPLOS);
       return Promise.all(claves.map(function (k) { return leerEjemplo(k + '/informe.json'); })).then(function (v) {
@@ -321,8 +322,10 @@
       ranking: r.ranking || inf.ranking || null,
       grados: gr,
       overlay: r.overlay || null,
-      figura: r.figura || null
+      figura: r.figura || null,
+      salida: r.salida || null
     });
+    $('exp-nota').textContent = EXP_NOTA;
     pintaTodo();
     $('res-vacio').hidden = true;
     $('res').hidden = false;
@@ -561,6 +564,22 @@
 
   ['f-reg', 'f-est', 'f-gra', 'f-lad'].forEach(function (i) { $(i).addEventListener('change', pintaTabla); });
   $('f-txt').addEventListener('input', pintaTabla);
+
+  // ---------- exportar
+
+  var EXP_NOTA = 'Genera un PDF y un ZIP (Markdown, JSON e imágenes) para pasar a una IA. ' +
+    'Contienen datos del caso: guárdalos solo dentro del entorno autorizado.';
+
+  $('b-exportar').addEventListener('click', async function () {
+    var b = this;
+    b.disabled = true;
+    banda('');
+    $('exp-nota').textContent = 'Exportando…';
+    var r = await llamar('exportar', D.salida);
+    b.disabled = false;
+    $('exp-nota').textContent = r.rutas && r.rutas.length ? 'Guardado:\n' + r.rutas.join('\n') : EXP_NOTA;
+    if (r.error) banda('No se pudo exportar. ' + r.error);
+  });
 
   // ---------- historial
 
