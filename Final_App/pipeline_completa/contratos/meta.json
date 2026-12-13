@@ -1,0 +1,2 @@
+{"alias": "sma_blocs", "n_series_detectadas": 1, "forma": [384, 384, 22], "voxel_mm": [0.78, 0.78, 8.4], "orientacion": "LPS", "conversor": "simpleitk",
+ "cabecera": {"descripcion_serie": "t1_tse_ax", "scanning_sequence": "SE", "sequence_variant": "SK\\SP", "scan_options": "", "tiempo_inversion_ms": null, "tr_ms": 600.0, "te_ms": 12.0}}

@@ -1,0 +1,128 @@
+{
+  "id": "dmd",
+  "meta": {
+    "edad_anos": 5,
+    "sexo": "M",
+    "secuencia": "T1_TIRM",
+    "regiones_cubiertas": [
+      "muslo",
+      "pierna"
+    ]
+  },
+  "musculos": {
+    "TA": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "PL": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "LG": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "MG": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "SOL": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "TP": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "RF": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "VM": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "VI": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "VL": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "SM": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "ST": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "BF": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "AM": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "SART": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "GRAC": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "AL": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "GMAX": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "GMED": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "FDL": {
+      "derecha": null,
+      "izquierda": null
+    }
+  },
+  "signos": {
+    "borde_sol_gemelos": null,
+    "target_RF": null,
+    "VL_periferico_centro_respetado": null,
+    "trefoil": null,
+    "AL_hipertrofia": null
+  },
+  "regiones_grado": {
+    "muslo": null,
+    "pierna": null,
+    "pelvis": null
+  },
+  "irg_region": {
+    "nota": "Indice relativo intra-paciente de EXP05b (0 musculo conservado propio, 1 grasa subcutanea). No es fraccion grasa ni grado Mercuri. Informativo: ninguna regla lo usa.",
+    "muslo": [
+      {
+        "serie_orden": 1,
+        "derecha": 0.499,
+        "izquierda": 0.507,
+        "estable": true,
+        "cortes_usados": 24
+      }
+    ],
+    "pierna": [
+      {
+        "serie_orden": 1,
+        "derecha": 0.719,
+        "izquierda": 0.678,
+        "estable": false,
+        "cortes_usados": 17
+      }
+    ]
+  },
+  "nota": "Sin lectura visual por musculo: ningun grado ni signo registrado. Las reglas no se pueden evaluar."
+}

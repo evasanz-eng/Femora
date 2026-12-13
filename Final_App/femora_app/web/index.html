@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Femora</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="saltar" href="#principal" data-i18n="skip">Ves al contingut</a>
+
+<header class="cab"><div class="cab-in">
+  <div class="marca"><img class="logo" src="logo.svg" alt="" width="40" height="40"><div class="marca-txt">Femora<small data-i18n="app.sub">MuscleDecode · eina de suport a la recerca</small></div></div>
+  <nav role="tablist" data-i18n-aria="nav.aria" aria-label="Pantalles" id="tabs">
+    <button role="tab" id="t-inicio" aria-selected="true" aria-controls="v-inicio" data-vista="inicio" tabindex="0" data-i18n="nav.inicio">1 Inici</button>
+    <button role="tab" id="t-progreso" aria-selected="false" aria-controls="v-progreso" data-vista="progreso" tabindex="-1" data-i18n="nav.progreso">2 Progrés</button>
+    <button role="tab" id="t-resultado" aria-selected="false" aria-controls="v-resultado" data-vista="resultado" tabindex="-1" data-i18n="nav.resultado">3 Resultat</button>
+    <button role="tab" id="t-historial" aria-selected="false" aria-controls="v-historial" data-vista="historial" tabindex="-1" data-i18n="nav.historial">4 Historial</button>
+  </nav>
+  <label class="idioma"><span class="sr" data-i18n="idioma.etiq">Idioma</span>
+    <select id="idioma">
+      <option value="ca" selected>Català</option>
+      <option value="es">Castellano</option>
+      <option value="en">English</option>
+    </select>
+  </label>
+</div></header>
+
+<main id="principal">
+  <div class="banda" id="banda" role="alert" hidden><span class="ico" aria-hidden="true">✖</span><span id="banda-t"></span></div>
+
+  <!-- 1 INICIO -->
+  <section class="vista" id="v-inicio" role="tabpanel" aria-labelledby="t-inicio" tabindex="-1">
+    <div class="tarjeta">
+      <h2 data-i18n="ini.titulo">Analitzar una sèrie</h2>
+      <p class="nota" id="modo" role="status" hidden></p>
+      <form class="form" id="form" novalidate>
+        <div class="campo">
+          <label for="carpeta" class="etiq" data-i18n="ini.carpeta.etiq">Carpeta DICOM (una sola sèrie)</label>
+          <div class="fila">
+            <input type="text" id="carpeta" readonly data-i18n-ph="ini.carpeta.vacia" placeholder="Cap carpeta triada">
+            <button class="btn" type="button" id="b-carpeta" data-i18n="ini.carpeta.btn">Triar carpeta…</button>
+          </div>
+          <small data-i18n="ini.carpeta.ayuda">La CLI comprova que la carpeta conté una sola sèrie i rebutja les que en tinguin diverses.</small>
+        </div>
+
+        <div class="campo">
+          <label for="alias" class="etiq" data-i18n="ini.alias.etiq">Àlies de la sèrie</label>
+          <input type="text" id="alias" autocomplete="off" spellcheck="false" aria-describedby="alias-ayuda alias-err" aria-invalid="false">
+          <small id="alias-ayuda" data-i18n="ini.alias.ayuda">Només lletres sense accents, números, _ i -. No escriguis el nom ni la data del pacient.</small>
+          <p class="error-campo" id="alias-err" aria-live="polite"></p>
+        </div>
+
+        <div class="campo">
+          <span class="etiq" id="l-dseg" data-i18n="ini.dseg.etiq">Segmentació existent (opcional)</span>
+          <div class="fila">
+            <input type="text" id="dseg" readonly aria-labelledby="l-dseg" data-i18n-ph="ini.dseg.vacia" placeholder="Sense selecció: s'executa MuscleMap (uns 70 a 90 s)">
+            <button class="btn" type="button" id="b-dseg" data-i18n="ini.dseg.btn">Triar dseg…</button>
+            <button class="btn" type="button" id="b-quitar-dseg" data-i18n="ini.dseg.quitar" hidden>Treure</button>
+          </div>
+        </div>
+
+        <div><button class="btn pri" type="submit" id="b-analizar" data-i18n="ini.analizar">Analitzar</button></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- 2 PROGRESO -->
+  <section class="vista" id="v-progreso" role="tabpanel" aria-labelledby="t-progreso" tabindex="-1" hidden>
+    <div class="tarjeta">
+      <h2><span data-i18n="prog.titulo">Progrés</span> <span class="muted" id="prog-alias"></span></h2>
+      <p class="vacio" id="prog-vacio" data-i18n="prog.vacio">No hi ha cap anàlisi en curs.</p>
+      <div id="prog-cuerpo" hidden>
+        <p class="nota" style="margin-top:0" data-i18n="prog.nota">La segmentació (M3) triga uns 70 a 90 s si no s'usa una segmentació existent.</p>
+        <p class="resumen" id="prog-resumen" aria-live="polite"></p>
+        <ol class="pasos" id="pasos" data-i18n-aria="prog.aria" aria-label="Passos de l'anàlisi"></ol>
+        <div class="barra" id="barra" role="progressbar" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0" data-i18n-aria="prog.barra" aria-label="Passos completats"><i id="barra-i"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 RESULTADO -->
+  <section class="vista" id="v-resultado" role="tabpanel" aria-labelledby="t-resultado" tabindex="-1" hidden>
+    <div class="tarjeta" id="res-vacio">
+      <h2 data-i18n="res.vacio.titulo">Resultat</h2>
+      <p class="vacio" data-i18n="res.vacio.texto">Encara no hi ha cap anàlisi. Analitza una sèrie o obre una de l'historial.</p>
+    </div>
+
+    <div id="res" hidden>
+      <div id="estado"></div>
+
+      <div class="exportar">
+        <button class="btn pri" type="button" id="b-exportar" data-i18n="exp.btn">Exporta l'informe…</button>
+        <p class="nota" id="exp-nota" role="status"></p>
+      </div>
+
+      <div class="tarjeta">
+        <h2 data-i18n="fig.titulo">Figura per al metge</h2>
+        <img id="figura" class="figura" alt="" hidden>
+        <p class="nota" id="figura-nota" data-i18n="fig.nota">Talls representatius amb els músculs ressaltats per grau provisional (escala no calibrada). Les trames marquen els valors dubtosos.</p>
+      </div>
+
+      <div class="rejilla">
+        <div class="pila">
+          <div class="tarjeta"><h2 data-i18n="cal.titulo">Qualitat de la sèrie</h2><div id="calidad"></div></div>
+          <div class="tarjeta"><h2 data-i18n="sens.titulo">Sensitivitat ±10 %</h2><div id="sens"></div></div>
+        </div>
+        <div class="tarjeta">
+          <h2 data-i18n="ov.titulo">Control de la segmentació</h2>
+          <img id="overlay" class="overlay" alt="">
+          <p class="nota" id="overlay-nota" data-i18n="ov.nota">Tres talls amb la màscara superposada. Serveix per comprovar a ull que cada múscul cau on toca.</p>
+        </div>
+      </div>
+
+      <div class="tarjeta">
+        <h2 data-i18n="mus.titulo">Músculs</h2>
+        <div class="filtros" role="group" data-i18n-aria="f.aria" aria-label="Filtres de la taula">
+          <label><span data-i18n="f.region">Regió</span><select id="f-reg"><option value="" data-i18n="f.todas">Totes</option></select></label>
+          <label><span data-i18n="f.estado">Estat</span><select id="f-est"><option value="" data-i18n="f.todos">Tots</option><option value="evaluable" data-i18n="f.evaluable">Avaluable</option><option value="dudoso" data-i18n="f.dudoso">Dubtós</option><option value="no_evaluable" data-i18n="f.noeval">No avaluable</option></select></label>
+          <label><span data-i18n="f.grado">Grau</span><select id="f-gra"><option value="" data-i18n="f.todos">Tots</option><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+          <label><span data-i18n="f.lado">Costat (no verificat)</span><select id="f-lad"><option value="" data-i18n="f.ambos">Tots dos</option><option value="L">L</option><option value="R">R</option></select></label>
+          <label><span data-i18n="f.buscar">Cerca</span><input type="search" id="f-txt" data-i18n-ph="f.buscar.ph" placeholder="Nom o sigla"></label>
+          <span class="muted" id="f-cuenta" role="status"></span>
+        </div>
+        <div class="tabla-caja" tabindex="0" role="region" data-i18n-aria="tabla.aria" aria-label="Taula de músculs, desplaçable">
+          <table>
+            <caption class="muted pie-tabla" data-i18n="tabla.caption">* Costat no verificat: l'informe no afirma lateralitat. % = greix amb erosió, grau provisional sense calibrar.</caption>
+            <thead><tr><th data-i18n="th.sigla">Sigla</th><th data-i18n="th.musculo">Múscul</th><th data-i18n="th.lado">Costat*</th><th data-i18n="th.region">Regió</th><th class="n" data-i18n="th.pct">% greix</th><th data-i18n="th.grado">Grau</th><th data-i18n="th.estado">Estat</th></tr></thead>
+            <tbody id="tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="tarjeta"><h2 data-i18n="rank.titulo">Rànquing de candidates</h2><div id="ranking"></div></div>
+      <div class="tarjeta"><h2 data-i18n="lim.titulo">Limitacions</h2><ul class="lim" id="lim"></ul></div>
+    </div>
+  </section>
+
+  <!-- 4 HISTORIAL -->
+  <section class="vista" id="v-historial" role="tabpanel" aria-labelledby="t-historial" tabindex="-1" hidden>
+    <div class="tarjeta">
+      <h2 data-i18n="hist.titulo">Sèries analitzades</h2>
+      <div class="tabla-caja">
+        <table>
+          <thead><tr><th data-i18n="hist.alias">Àlies</th><th data-i18n="hist.estado">Estat</th><th class="n" data-i18n="hist.codigo">Codi</th><th><span class="sr" data-i18n="hist.accion">Acció</span></th></tr></thead>
+          <tbody id="hist"></tbody>
+        </table>
+      </div>
+      <p class="nota" data-i18n="hist.nota">Es desen àlies, estat, codi de sortida i carpeta de sortida. Mai noms ni dates del pacient.</p>
+    </div>
+  </section>
+</main>
+
+<div class="aviso" id="aviso-pie" role="note" data-i18n-aria="aviso" aria-label="Avís obligatori" hidden><div class="aviso-in"><strong data-i18n="aviso">Avís.</strong> <span id="aviso"></span></div></div>
+
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

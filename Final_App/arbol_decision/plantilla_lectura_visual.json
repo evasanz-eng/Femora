@@ -1,0 +1,114 @@
+{
+  "id": "PLANTILLA",
+  "instrucciones": [
+    "LECTURA A CIEGAS: quien lee no debe conocer el diagnostico ni el gen. Los pacientes se cargan con su codigo; los criterios deben estar congelados antes de leer.",
+    "Grado por musculo y lado en escala de Mercuri 0-4 (0 normal; 4 infiltracion fibroadiposa grave), como en la Tabla 2 de Quijano-Roy 2012. Usar el criterio de la escala, sin inventar umbrales.",
+    "Si el musculo no se ve, no es valorable o el corte no esta: poner null. No poner 0 por defecto.",
+    "No hace falta calcular el maximo de ambos lados: el motor toma el maximo solo. Si un lado es null, se usa el otro.",
+    "Signos: true si se observa, false si se observa que no esta, null si no se puede decidir.",
+    "Si la secuencia no es T1 TSE, cambiar meta.secuencia a T1_TIRM u otra. Si la lectura no es a ciegas, poner meta.lector_ciego a false (genera aviso).",
+    "regiones_grado: grado de la region en conjunto, o null si no se asigna."
+  ],
+  "meta": {
+    "edad_anos": null,
+    "sexo": null,
+    "secuencia": "T1_TSE",
+    "regiones_cubiertas": [],
+    "origen_grados": "lectura_visual",
+    "lector_ciego": true
+  },
+  "musculos": {
+    "TA": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "PL": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "LG": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "MG": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "SOL": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "TP": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "RF": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "VM": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "VI": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "VL": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "SM": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "ST": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "BF": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "AM": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "SART": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "GRAC": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "AL": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "GMAX": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "GMED": {
+      "derecha": null,
+      "izquierda": null
+    },
+    "FDL": {
+      "derecha": null,
+      "izquierda": null
+    }
+  },
+  "signos": {
+    "borde_sol_gemelos": null,
+    "target_RF": null,
+    "VL_periferico_centro_respetado": null,
+    "trefoil": null,
+    "AL_hipertrofia": null
+  },
+  "regiones_grado": {
+    "muslo": null,
+    "pierna": null,
+    "pelvis": null
+  }
+}

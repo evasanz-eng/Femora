@@ -1,0 +1,176 @@
+alias,label,nombre,voxeles
+tk2_muslo,5101,Left Thoracolumbar Multifidus,48
+tk2_muslo,6101,Left Gluteus Minimus,46
+tk2_muslo,6102,Right Gluteus Minimus,575
+tk2_muslo,6111,Left Gluteus Medius,2681
+tk2_muslo,6112,Right Gluteus Medius,2718
+tk2_muslo,6121,Left Gluteus Maximus,4866
+tk2_muslo,6122,Right Gluteus Maximus,12038
+tk2_muslo,6132,Right Tensor Fasciae Latae,231
+tk2_muslo,6141,Left Iliacus,1003
+tk2_muslo,6142,Right Iliacus,984
+tk2_muslo,6151,Left Ilium,2093
+tk2_muslo,6152,Right Ilium,3687
+tk2_muslo,6160,Sacrum,693
+tk2_muslo,6171,Left Femur,684
+tk2_muslo,6172,Right Femur,4482
+tk2_muslo,6192,Right Pectineus,190
+tk2_muslo,7101,Left Vastus Lateralis,47
+tk2_muslo,7112,Right Vastus Intermedius,2
+tk2_muslo,7121,Left Vastus Medialis,44
+tk2_muslo,7122,Right Vastus Medialis,20
+tk2_muslo,7131,Left Rectus Femoris,106
+tk2_muslo,7132,Right Rectus Femoris,193
+tk2_muslo,7141,Left Sartorius,28
+tk2_muslo,7142,Right Sartorius,254
+tk2_muslo,7151,Left Gracilis,251
+tk2_muslo,7152,Right Gracilis,1143
+tk2_muslo,7161,Left Semimembranosus,533
+tk2_muslo,7162,Right Semimembranosus,2291
+tk2_muslo,7171,Left Semitendinosus,88
+tk2_muslo,7172,Right Semitendinosus,173
+tk2_muslo,7181,Left Biceps Femoris Long Head,71
+tk2_muslo,7201,Left Adductor Magnus,13
+tk2_muslo,7202,Right Adductor Magnus,588
+tk2_muslo,7211,Left Adductor Longus,374
+tk2_muslo,7212,Right Adductor Longus,892
+tk2_muslo,7221,Left Adductor Brevis,654
+tk2_muslo,7222,Right Adductor Brevis,679
+tk2_muslo,8101,Left Tibialis Anterior,28
+tk2_muslo,8102,Right Tibialis Anterior,416
+tk2_muslo,8111,Left Tibialis Posterior,1114
+tk2_muslo,8112,Right Tibialis Posterior,741
+tk2_muslo,8121,Left Peroneus Longus,751
+tk2_muslo,8122,Right Peroneus Longus,721
+tk2_muslo,8131,Left Soleus,4618
+tk2_muslo,8132,Right Soleus,4352
+tk2_muslo,8141,Left Medial Gastrocnemius,231
+tk2_muslo,8142,Right Medial Gastrocnemius,829
+tk2_muslo,8151,Left Lateral Gastrocnemius,229
+tk2_muslo,8152,Right Lateral Gastrocnemius,1921
+tk2_muslo,8161,Left Tibia,1050
+tk2_muslo,8162,Right Tibia,9353
+tk2_muslo,8171,Left Fibula,102
+tk2_muslo,8172,Right Fibula,195
+tk2_muslo,8181,Left Flexor Hallucis Longus,1358
+tk2_muslo,8182,Right Flexor Hallucis Longus,1435
+tk2_muslo,8191,Left Extensor Digitorum Longus,173
+tk2_muslo,8192,Right Extensor Digitorum Longus,392
+tk2_muslo,8201,Left Flexor Digitorum Longus,171
+tk2_muslo,8202,Right Flexor Digitorum Longus,148
+tk2_tibia,6171,Left Femur,232
+tk2_tibia,6172,Right Femur,2961
+tk2_tibia,7162,Right Semimembranosus,275
+tk2_tibia,8102,Right Tibialis Anterior,189
+tk2_tibia,8111,Left Tibialis Posterior,998
+tk2_tibia,8112,Right Tibialis Posterior,549
+tk2_tibia,8121,Left Peroneus Longus,585
+tk2_tibia,8122,Right Peroneus Longus,191
+tk2_tibia,8131,Left Soleus,10641
+tk2_tibia,8132,Right Soleus,2788
+tk2_tibia,8141,Left Medial Gastrocnemius,48
+tk2_tibia,8142,Right Medial Gastrocnemius,1059
+tk2_tibia,8152,Right Lateral Gastrocnemius,66
+tk2_tibia,8161,Left Tibia,2241
+tk2_tibia,8162,Right Tibia,7722
+tk2_tibia,8171,Left Fibula,67
+tk2_tibia,8172,Right Fibula,472
+tk2_tibia,8181,Left Flexor Hallucis Longus,701
+tk2_tibia,8182,Right Flexor Hallucis Longus,1111
+tk2_tibia,8191,Left Extensor Digitorum Longus,147
+tk2_tibia,8192,Right Extensor Digitorum Longus,270
+tk2_tibia,8201,Left Flexor Digitorum Longus,125
+lmna_448-2,6171,Left Femur,2866
+lmna_448-2,6172,Right Femur,7015
+lmna_448-2,7101,Left Vastus Lateralis,1311
+lmna_448-2,7102,Right Vastus Lateralis,4045
+lmna_448-2,7111,Left Vastus Intermedius,889
+lmna_448-2,7112,Right Vastus Intermedius,2596
+lmna_448-2,7121,Left Vastus Medialis,1400
+lmna_448-2,7122,Right Vastus Medialis,974
+lmna_448-2,7131,Left Rectus Femoris,29
+lmna_448-2,7132,Right Rectus Femoris,1534
+lmna_448-2,7141,Left Sartorius,20
+lmna_448-2,7142,Right Sartorius,26
+lmna_448-2,7151,Left Gracilis,179
+lmna_448-2,7152,Right Gracilis,1956
+lmna_448-2,7161,Left Semimembranosus,126
+lmna_448-2,7162,Right Semimembranosus,5182
+lmna_448-2,7171,Left Semitendinosus,940
+lmna_448-2,7172,Right Semitendinosus,162
+lmna_448-2,7181,Left Biceps Femoris Long Head,140
+lmna_448-2,7191,Left Biceps Femoris Short Head,30
+lmna_448-2,7192,Right Biceps Femoris Short Head,915
+lmna_448-2,7201,Left Adductor Magnus,46
+lmna_448-2,7202,Right Adductor Magnus,717
+lmna_448-2,7231,Left Patella,421
+lmna_448-2,7232,Right Patella,549
+lmna_448-2,8101,Left Tibialis Anterior,2098
+lmna_448-2,8102,Right Tibialis Anterior,1390
+lmna_448-2,8111,Left Tibialis Posterior,1579
+lmna_448-2,8112,Right Tibialis Posterior,1329
+lmna_448-2,8121,Left Peroneus Longus,2269
+lmna_448-2,8122,Right Peroneus Longus,954
+lmna_448-2,8131,Left Soleus,3334
+lmna_448-2,8132,Right Soleus,1872
+lmna_448-2,8141,Left Medial Gastrocnemius,397
+lmna_448-2,8142,Right Medial Gastrocnemius,167
+lmna_448-2,8151,Left Lateral Gastrocnemius,25
+lmna_448-2,8152,Right Lateral Gastrocnemius,14
+lmna_448-2,8161,Left Tibia,5396
+lmna_448-2,8162,Right Tibia,9568
+lmna_448-2,8171,Left Fibula,745
+lmna_448-2,8172,Right Fibula,241
+lmna_448-2,8181,Left Flexor Hallucis Longus,2946
+lmna_448-2,8182,Right Flexor Hallucis Longus,6
+lmna_448-2,8191,Left Extensor Digitorum Longus,2423
+lmna_448-2,8192,Right Extensor Digitorum Longus,731
+lmna_448-2,8201,Left Flexor Digitorum Longus,247
+lmna_448-2,8202,Right Flexor Digitorum Longus,302
+sma_blocs,5121,Left Psoas Major,547
+sma_blocs,6101,Left Gluteus Minimus,3732
+sma_blocs,6102,Right Gluteus Minimus,2835
+sma_blocs,6111,Left Gluteus Medius,11498
+sma_blocs,6112,Right Gluteus Medius,5702
+sma_blocs,6121,Left Gluteus Maximus,31866
+sma_blocs,6122,Right Gluteus Maximus,36560
+sma_blocs,6131,Left Tensor Fasciae Latae,1609
+sma_blocs,6132,Right Tensor Fasciae Latae,2575
+sma_blocs,6141,Left Iliacus,5787
+sma_blocs,6142,Right Iliacus,2265
+sma_blocs,6151,Left Ilium,7534
+sma_blocs,6152,Right Ilium,6720
+sma_blocs,6160,Sacrum,31
+sma_blocs,6171,Left Femur,22529
+sma_blocs,6172,Right Femur,22254
+sma_blocs,6191,Left Pectineus,1290
+sma_blocs,6192,Right Pectineus,1466
+sma_blocs,6202,Right Obturator Internus,169
+sma_blocs,6211,Left Obturator Externus,1550
+sma_blocs,6212,Right Obturator Externus,2311
+sma_blocs,7101,Left Vastus Lateralis,22487
+sma_blocs,7102,Right Vastus Lateralis,33297
+sma_blocs,7111,Left Vastus Intermedius,22489
+sma_blocs,7112,Right Vastus Intermedius,24608
+sma_blocs,7121,Left Vastus Medialis,16889
+sma_blocs,7122,Right Vastus Medialis,21108
+sma_blocs,7131,Left Rectus Femoris,4771
+sma_blocs,7132,Right Rectus Femoris,9828
+sma_blocs,7141,Left Sartorius,11350
+sma_blocs,7142,Right Sartorius,10755
+sma_blocs,7151,Left Gracilis,3996
+sma_blocs,7152,Right Gracilis,4720
+sma_blocs,7161,Left Semimembranosus,14478
+sma_blocs,7162,Right Semimembranosus,19703
+sma_blocs,7171,Left Semitendinosus,8586
+sma_blocs,7172,Right Semitendinosus,10628
+sma_blocs,7181,Left Biceps Femoris Long Head,7310
+sma_blocs,7182,Right Biceps Femoris Long Head,7447
+sma_blocs,7191,Left Biceps Femoris Short Head,5450
+sma_blocs,7192,Right Biceps Femoris Short Head,3506
+sma_blocs,7201,Left Adductor Magnus,18811
+sma_blocs,7202,Right Adductor Magnus,19584
+sma_blocs,7211,Left Adductor Longus,6506
+sma_blocs,7212,Right Adductor Longus,7677
+sma_blocs,7221,Left Adductor Brevis,5331
+sma_blocs,7222,Right Adductor Brevis,5418

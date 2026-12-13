@@ -1,0 +1,6 @@
+femora
+*.venv/
+__pycache__/
+.pytest_cache/
+resultados/
+ejemplos/

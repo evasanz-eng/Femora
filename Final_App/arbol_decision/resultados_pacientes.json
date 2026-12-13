@@ -1,0 +1,276 @@
+[
+  {
+    "grados_registrados": 0,
+    "paciente": "col6",
+    "resultado": {
+      "avisos": [],
+      "conclusion": "no concluyente",
+      "descargo": "Ordenación cualitativa por concordancia con patrones publicados de RM muscular. Herramienta de apoyo; no sustituye la valoración clínica.",
+      "id": "col6",
+      "incompatibles_con_los_datos": [],
+      "no_evaluables_con_estos_datos": [
+        "COL6",
+        "DMD",
+        "DNM2",
+        "GAA",
+        "LAMA2",
+        "LMNA",
+        "RYR1",
+        "SEPN1",
+        "SMA",
+        "TK2",
+        "TPM2",
+        "TTN"
+      ],
+      "ranking": [],
+      "sin_criterios_suficientes": [
+        "TPM3"
+      ]
+    },
+    "signos_registrados": 0
+  },
+  {
+    "grados_registrados": 0,
+    "paciente": "dmd",
+    "resultado": {
+      "avisos": [
+        "Secuencia T1_TIRM: contraste distinto del de las fuentes; interpretar con cautela."
+      ],
+      "conclusion": "no concluyente",
+      "descargo": "Ordenación cualitativa por concordancia con patrones publicados de RM muscular. Herramienta de apoyo; no sustituye la valoración clínica.",
+      "id": "dmd",
+      "incompatibles_con_los_datos": [],
+      "no_evaluables_con_estos_datos": [
+        "COL6",
+        "DMD",
+        "DNM2",
+        "GAA",
+        "LAMA2",
+        "LMNA",
+        "RYR1",
+        "SEPN1",
+        "SMA",
+        "TK2",
+        "TPM2",
+        "TTN"
+      ],
+      "ranking": [],
+      "sin_criterios_suficientes": [
+        "TPM3"
+      ]
+    },
+    "signos_registrados": 0
+  },
+  {
+    "grados_registrados": 0,
+    "paciente": "lama2",
+    "resultado": {
+      "avisos": [],
+      "conclusion": "no concluyente",
+      "descargo": "Ordenación cualitativa por concordancia con patrones publicados de RM muscular. Herramienta de apoyo; no sustituye la valoración clínica.",
+      "id": "lama2",
+      "incompatibles_con_los_datos": [],
+      "no_evaluables_con_estos_datos": [
+        "COL6",
+        "DMD",
+        "DNM2",
+        "GAA",
+        "LAMA2",
+        "LMNA",
+        "RYR1",
+        "SEPN1",
+        "SMA",
+        "TK2",
+        "TPM2",
+        "TTN"
+      ],
+      "ranking": [],
+      "sin_criterios_suficientes": [
+        "TPM3"
+      ]
+    },
+    "signos_registrados": 0
+  },
+  {
+    "grados_registrados": 0,
+    "paciente": "lmna",
+    "resultado": {
+      "avisos": [],
+      "conclusion": "no concluyente",
+      "descargo": "Ordenación cualitativa por concordancia con patrones publicados de RM muscular. Herramienta de apoyo; no sustituye la valoración clínica.",
+      "id": "lmna",
+      "incompatibles_con_los_datos": [],
+      "no_evaluables_con_estos_datos": [
+        "COL6",
+        "DMD",
+        "DNM2",
+        "GAA",
+        "LAMA2",
+        "LMNA",
+        "RYR1",
+        "SEPN1",
+        "SMA",
+        "TK2",
+        "TPM2",
+        "TTN"
+      ],
+      "ranking": [],
+      "sin_criterios_suficientes": [
+        "TPM3"
+      ]
+    },
+    "signos_registrados": 0
+  },
+  {
+    "grados_registrados": 0,
+    "paciente": "ryr1",
+    "resultado": {
+      "avisos": [],
+      "conclusion": "no concluyente",
+      "descargo": "Ordenación cualitativa por concordancia con patrones publicados de RM muscular. Herramienta de apoyo; no sustituye la valoración clínica.",
+      "id": "ryr1",
+      "incompatibles_con_los_datos": [],
+      "no_evaluables_con_estos_datos": [
+        "COL6",
+        "DMD",
+        "DNM2",
+        "GAA",
+        "LAMA2",
+        "LMNA",
+        "RYR1",
+        "SEPN1",
+        "SMA",
+        "TK2",
+        "TPM2",
+        "TTN"
+      ],
+      "ranking": [],
+      "sin_criterios_suficientes": [
+        "TPM3"
+      ]
+    },
+    "signos_registrados": 0
+  },
+  {
+    "grados_registrados": 0,
+    "paciente": "sma",
+    "resultado": {
+      "avisos": [],
+      "conclusion": "no concluyente",
+      "descargo": "Ordenación cualitativa por concordancia con patrones publicados de RM muscular. Herramienta de apoyo; no sustituye la valoración clínica.",
+      "id": "sma",
+      "incompatibles_con_los_datos": [],
+      "no_evaluables_con_estos_datos": [
+        "COL6",
+        "DMD",
+        "DNM2",
+        "GAA",
+        "LAMA2",
+        "LMNA",
+        "RYR1",
+        "SEPN1",
+        "SMA",
+        "TK2",
+        "TPM2",
+        "TTN"
+      ],
+      "ranking": [],
+      "sin_criterios_suficientes": [
+        "TPM3"
+      ]
+    },
+    "signos_registrados": 0
+  },
+  {
+    "grados_registrados": 0,
+    "paciente": "tk2",
+    "resultado": {
+      "avisos": [],
+      "conclusion": "no concluyente",
+      "descargo": "Ordenación cualitativa por concordancia con patrones publicados de RM muscular. Herramienta de apoyo; no sustituye la valoración clínica.",
+      "id": "tk2",
+      "incompatibles_con_los_datos": [],
+      "no_evaluables_con_estos_datos": [
+        "COL6",
+        "DMD",
+        "DNM2",
+        "GAA",
+        "LAMA2",
+        "LMNA",
+        "RYR1",
+        "SEPN1",
+        "SMA",
+        "TK2",
+        "TPM2",
+        "TTN"
+      ],
+      "ranking": [],
+      "sin_criterios_suficientes": [
+        "TPM3"
+      ]
+    },
+    "signos_registrados": 0
+  },
+  {
+    "grados_registrados": 0,
+    "paciente": "tpm3",
+    "resultado": {
+      "avisos": [
+        "Edad <= 3 años: estadio temprano; la ausencia de afectación no excluye ninguna enfermedad."
+      ],
+      "conclusion": "no concluyente",
+      "descargo": "Ordenación cualitativa por concordancia con patrones publicados de RM muscular. Herramienta de apoyo; no sustituye la valoración clínica.",
+      "id": "tpm3",
+      "incompatibles_con_los_datos": [],
+      "no_evaluables_con_estos_datos": [
+        "COL6",
+        "DMD",
+        "DNM2",
+        "GAA",
+        "LAMA2",
+        "LMNA",
+        "RYR1",
+        "SEPN1",
+        "SMA",
+        "TK2",
+        "TPM2",
+        "TTN"
+      ],
+      "ranking": [],
+      "sin_criterios_suficientes": [
+        "TPM3"
+      ]
+    },
+    "signos_registrados": 0
+  },
+  {
+    "grados_registrados": 0,
+    "paciente": "ttn",
+    "resultado": {
+      "avisos": [],
+      "conclusion": "no concluyente",
+      "descargo": "Ordenación cualitativa por concordancia con patrones publicados de RM muscular. Herramienta de apoyo; no sustituye la valoración clínica.",
+      "id": "ttn",
+      "incompatibles_con_los_datos": [],
+      "no_evaluables_con_estos_datos": [
+        "COL6",
+        "DMD",
+        "DNM2",
+        "GAA",
+        "LAMA2",
+        "LMNA",
+        "RYR1",
+        "SEPN1",
+        "SMA",
+        "TK2",
+        "TPM2",
+        "TTN"
+      ],
+      "ranking": [],
+      "sin_criterios_suficientes": [
+        "TPM3"
+      ]
+    },
+    "signos_registrados": 0
+  }
+]

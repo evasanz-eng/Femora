@@ -1,0 +1,113 @@
+{
+  "id": "Perry2023_MMS",
+  "cita": "Perry L et al. Muscle magnetic resonance imaging involvement patterns in nemaline myopathies. Ann Clin Transl Neurol 2023. DOI 10.1002/acn3.51816. Tabla 1 'Modified Mercuri score (MMS) description'",
+  "definiciones_literales": {
+    "0": "Normal appearance",
+    "1": "Early fat infiltration, scattered areas of T1 high signal",
+    "2": "Numerous discrete areas of T1 high signal with beginning confluence <30% of the volume",
+    "3": "Fat infiltration 30–60% of volume",
+    "4": "Fat infiltration >60% of the volume",
+    "5": "End stage, no residual muscle tissue"
+  },
+  "metrica": "pct_grasa_erosion; si falta, pct_grasa",
+  "cortes_pct": [
+    5.0,
+    15.0,
+    30.0,
+    60.0
+  ],
+  "grados_arbol": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "origen_de_cada_corte": {
+    "5.0": "fijado por Opus (el estándar no da porcentaje para 0/1): por debajo del 5 % se considera aspecto normal",
+    "15.0": "fijado por Opus (el estándar solo dice '<30%' para el grado 2): regla conservadora, el grado 2 empieza en la mitad del tramo <30 %",
+    "30.0": "literal: '<30%' (grado 2) / '30–60%' (grado 3)",
+    "60.0": "literal: '30–60%' (grado 3) / '>60%' (grado 4)"
+  },
+  "nota": "Valor < 5 → 0; 5–<15 → 1; 15–<30 → 2; 30–<60 → 3; ≥ 60 → 4. Los grados 4 y 5 de Perry se juntan en el 4 porque arbol.py solo admite 0–4 (solo usa el corte ≥2 / ≤1). Los porcentajes del estándar son extensión visual; aquí se comparan con el porcentaje de vóxeles en la banda de grasa T1. No calibrado con datos propios.",
+  "confianza": {
+    "maximo": 90,
+    "f_serie": {
+      "fiable": 1.0,
+      "dudosa": 0.4,
+      "sin_datos": 0.0
+    },
+    "separacion": {
+      "minimo": 0.15,
+      "saturacion": 0.4
+    },
+    "tamano": {
+      "vox_min": 200,
+      "vox_sat": 1000,
+      "cortes_min": 2,
+      "cortes_sat": 5
+    },
+    "margen": {
+      "saturacion": 0.3
+    },
+    "rejilla": {
+      "igual": 1.0,
+      "remuestreada": 0.7
+    },
+    "estabilidad": {
+      "un_cambio": 0.5,
+      "dos_cambios": 0.0
+    },
+    "pesos_medicion": {
+      "separacion": 0.25,
+      "tamano": 0.2,
+      "margen": 0.25,
+      "estabilidad": 0.2,
+      "rejilla": 0.1
+    },
+    "cobertura": {
+      "minimo": 6,
+      "saturacion": 20
+    },
+    "pesos_serie": {
+      "separacion": 0.4,
+      "cobertura": 0.3,
+      "musculos": 0.3
+    },
+    "f_estado_conclusion": {
+      "ok": 1.0,
+      "dudoso": 0.4
+    },
+    "pesos_conclusion": {
+      "cobertura": 0.2,
+      "signos": 0.1,
+      "unicidad": 0.2,
+      "margen_clave": 0.2,
+      "fragilidad": 0.15,
+      "reglas_compartidas": 0.15
+    },
+    "margen_clave": {
+      "P1": 0.6,
+      "P2_o_mas": 1.0,
+      "X": 0.4,
+      "D": 0.3,
+      "S": 0.2,
+      "E": 0.1,
+      "sin_segundo_nivel": 0.0
+    },
+    "umbral_baja": 40,
+    "umbral_alta": 70,
+    "justificacion": {
+      "maximo": "Con una sola serie y sin calibración no se justifica el 100 %. 90 es un techo arbitrario y documentado.",
+      "f_serie": "dudosa = 0.4: una serie dudosa no puede dar confianza alta (techo efectivo 36 %). 0.4 es arbitrario.",
+      "separacion": "0.15 es el umbral que ya usa M4 para marcar la serie dudosa. 0.40 es la separación de la mejor serie probada (sma_blocs, 0.3987). Ambos arbitrarios fuera de eso.",
+      "tamano": "200 vóxeles y 2 cortes son los mínimos de M3. 1000 vóxeles y 5 cortes se eligen como 'holgado'; sin base empírica.",
+      "margen": "0.10 es el margen de 'dudoso' de M5 (FACTOR_DUDOSO). Se satura en 0.30, el triple.",
+      "rejilla": "Una segmentación remuestreada a la rejilla de la imagen pierde precisión en los bordes; 0.7 es arbitrario.",
+      "estabilidad": "Mide cuántos de los dos cambios de umbral (-10 %, +10 %) cambian el grado.",
+      "pesos": "Todos los pesos son decisiones del equipo, sin ajuste a datos. Ver CONFIANZA.md, análisis de sensibilidad.",
+      "margen_clave": "Cuanto más arriba en la clave de orden (P, X, D, S, E) está la primera diferencia con el siguiente nivel, más separado está el candidato.",
+      "umbral_baja": "Por debajo de 40 el nivel 1 del ranking se marca como confianza baja. Arbitrario."
+    }
+  }
+}
