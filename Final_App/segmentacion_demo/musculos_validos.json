@@ -1,0 +1,480 @@
+{
+  "afin_igual": true,
+  "forma_igual": true,
+  "musculos": [
+    {
+      "codigo": 5121,
+      "lado": "izquierda",
+      "motivo": "region_rechazada",
+      "n_cortes": 5,
+      "n_vox": 547,
+      "nombre": "Psoas Major",
+      "region": "tronco",
+      "sigla": null,
+      "valido": false
+    },
+    {
+      "codigo": 6101,
+      "lado": "izquierda",
+      "motivo": null,
+      "n_cortes": 7,
+      "n_vox": 3732,
+      "nombre": "Gluteus Minimus",
+      "region": "pelvis",
+      "sigla": null,
+      "valido": true
+    },
+    {
+      "codigo": 6102,
+      "lado": "derecha",
+      "motivo": null,
+      "n_cortes": 7,
+      "n_vox": 2835,
+      "nombre": "Gluteus Minimus",
+      "region": "pelvis",
+      "sigla": null,
+      "valido": true
+    },
+    {
+      "codigo": 6111,
+      "lado": "izquierda",
+      "motivo": null,
+      "n_cortes": 9,
+      "n_vox": 11498,
+      "nombre": "Gluteus Medius",
+      "region": "pelvis",
+      "sigla": "GMED",
+      "valido": true
+    },
+    {
+      "codigo": 6112,
+      "lado": "derecha",
+      "motivo": null,
+      "n_cortes": 7,
+      "n_vox": 5702,
+      "nombre": "Gluteus Medius",
+      "region": "pelvis",
+      "sigla": "GMED",
+      "valido": true
+    },
+    {
+      "codigo": 6121,
+      "lado": "izquierda",
+      "motivo": null,
+      "n_cortes": 19,
+      "n_vox": 31866,
+      "nombre": "Gluteus Maximus",
+      "region": "pelvis",
+      "sigla": "GMAX",
+      "valido": true
+    },
+    {
+      "codigo": 6122,
+      "lado": "derecha",
+      "motivo": null,
+      "n_cortes": 21,
+      "n_vox": 36560,
+      "nombre": "Gluteus Maximus",
+      "region": "pelvis",
+      "sigla": "GMAX",
+      "valido": true
+    },
+    {
+      "codigo": 6131,
+      "lado": "izquierda",
+      "motivo": null,
+      "n_cortes": 10,
+      "n_vox": 1609,
+      "nombre": "Tensor Fasciae Latae",
+      "region": "pelvis",
+      "sigla": null,
+      "valido": true
+    },
+    {
+      "codigo": 6132,
+      "lado": "derecha",
+      "motivo": null,
+      "n_cortes": 10,
+      "n_vox": 2575,
+      "nombre": "Tensor Fasciae Latae",
+      "region": "pelvis",
+      "sigla": null,
+      "valido": true
+    },
+    {
+      "codigo": 6141,
+      "lado": "izquierda",
+      "motivo": null,
+      "n_cortes": 11,
+      "n_vox": 5787,
+      "nombre": "Iliacus",
+      "region": "pelvis",
+      "sigla": null,
+      "valido": true
+    },
+    {
+      "codigo": 6142,
+      "lado": "derecha",
+      "motivo": null,
+      "n_cortes": 6,
+      "n_vox": 2265,
+      "nombre": "Iliacus",
+      "region": "pelvis",
+      "sigla": null,
+      "valido": true
+    },
+    {
+      "codigo": 6191,
+      "lado": "izquierda",
+      "motivo": null,
+      "n_cortes": 4,
+      "n_vox": 1290,
+      "nombre": "Pectineus",
+      "region": "pelvis",
+      "sigla": null,
+      "valido": true
+    },
+    {
+      "codigo": 6192,
+      "lado": "derecha",
+      "motivo": null,
+      "n_cortes": 5,
+      "n_vox": 1466,
+      "nombre": "Pectineus",
+      "region": "pelvis",
+      "sigla": null,
+      "valido": true
+    },
+    {
+      "codigo": 6202,
+      "lado": "derecha",
+      "motivo": "pocos_voxeles",
+      "n_cortes": 2,
+      "n_vox": 169,
+      "nombre": "Obturator Internus",
+      "region": "pelvis",
+      "sigla": null,
+      "valido": false
+    },
+    {
+      "codigo": 6211,
+      "lado": "izquierda",
+      "motivo": null,
+      "n_cortes": 2,
+      "n_vox": 1550,
+      "nombre": "Obturator Externus",
+      "region": "pelvis",
+      "sigla": null,
+      "valido": true
+    },
+    {
+      "codigo": 6212,
+      "lado": "derecha",
+      "motivo": null,
+      "n_cortes": 2,
+      "n_vox": 2311,
+      "nombre": "Obturator Externus",
+      "region": "pelvis",
+      "sigla": null,
+      "valido": true
+    },
+    {
+      "codigo": 7101,
+      "lado": "izquierda",
+      "motivo": null,
+      "n_cortes": 31,
+      "n_vox": 22487,
+      "nombre": "Vastus Lateralis",
+      "region": "muslo",
+      "sigla": "VL",
+      "valido": true
+    },
+    {
+      "codigo": 7102,
+      "lado": "derecha",
+      "motivo": null,
+      "n_cortes": 31,
+      "n_vox": 33297,
+      "nombre": "Vastus Lateralis",
+      "region": "muslo",
+      "sigla": "VL",
+      "valido": true
+    },
+    {
+      "codigo": 7111,
+      "lado": "izquierda",
+      "motivo": null,
+      "n_cortes": 32,
+      "n_vox": 22489,
+      "nombre": "Vastus Intermedius",
+      "region": "muslo",
+      "sigla": "VI",
+      "valido": true
+    },
+    {
+      "codigo": 7112,
+      "lado": "derecha",
+      "motivo": null,
+      "n_cortes": 32,
+      "n_vox": 24608,
+      "nombre": "Vastus Intermedius",
+      "region": "muslo",
+      "sigla": "VI",
+      "valido": true
+    },
+    {
+      "codigo": 7121,
+      "lado": "izquierda",
+      "motivo": null,
+      "n_cortes": 26,
+      "n_vox": 16889,
+      "nombre": "Vastus Medialis",
+      "region": "muslo",
+      "sigla": "VM",
+      "valido": true
+    },
+    {
+      "codigo": 7122,
+      "lado": "derecha",
+      "motivo": null,
+      "n_cortes": 29,
+      "n_vox": 21108,
+      "nombre": "Vastus Medialis",
+      "region": "muslo",
+      "sigla": "VM",
+      "valido": true
+    },
+    {
+      "codigo": 7131,
+      "lado": "izquierda",
+      "motivo": null,
+      "n_cortes": 22,
+      "n_vox": 4771,
+      "nombre": "Rectus Femoris",
+      "region": "muslo",
+      "sigla": "RF",
+      "valido": true
+    },
+    {
+      "codigo": 7132,
+      "lado": "derecha",
+      "motivo": null,
+      "n_cortes": 25,
+      "n_vox": 9828,
+      "nombre": "Rectus Femoris",
+      "region": "muslo",
+      "sigla": "RF",
+      "valido": true
+    },
+    {
+      "codigo": 7141,
+      "lado": "izquierda",
+      "motivo": null,
+      "n_cortes": 40,
+      "n_vox": 11350,
+      "nombre": "Sartorius",
+      "region": "muslo",
+      "sigla": "SART",
+      "valido": true
+    },
+    {
+      "codigo": 7142,
+      "lado": "derecha",
+      "motivo": null,
+      "n_cortes": 39,
+      "n_vox": 10755,
+      "nombre": "Sartorius",
+      "region": "muslo",
+      "sigla": "SART",
+      "valido": true
+    },
+    {
+      "codigo": 7151,
+      "lado": "izquierda",
+      "motivo": null,
+      "n_cortes": 28,
+      "n_vox": 3996,
+      "nombre": "Gracilis",
+      "region": "muslo",
+      "sigla": "GRAC",
+      "valido": true
+    },
+    {
+      "codigo": 7152,
+      "lado": "derecha",
+      "motivo": null,
+      "n_cortes": 25,
+      "n_vox": 4720,
+      "nombre": "Gracilis",
+      "region": "muslo",
+      "sigla": "GRAC",
+      "valido": true
+    },
+    {
+      "codigo": 7161,
+      "lado": "izquierda",
+      "motivo": null,
+      "n_cortes": 22,
+      "n_vox": 14478,
+      "nombre": "Semimembranosus",
+      "region": "muslo",
+      "sigla": "SM",
+      "valido": true
+    },
+    {
+      "codigo": 7162,
+      "lado": "derecha",
+      "motivo": null,
+      "n_cortes": 23,
+      "n_vox": 19703,
+      "nombre": "Semimembranosus",
+      "region": "muslo",
+      "sigla": "SM",
+      "valido": true
+    },
+    {
+      "codigo": 7171,
+      "lado": "izquierda",
+      "motivo": null,
+      "n_cortes": 25,
+      "n_vox": 8586,
+      "nombre": "Semitendinosus",
+      "region": "muslo",
+      "sigla": "ST",
+      "valido": true
+    },
+    {
+      "codigo": 7172,
+      "lado": "derecha",
+      "motivo": null,
+      "n_cortes": 24,
+      "n_vox": 10628,
+      "nombre": "Semitendinosus",
+      "region": "muslo",
+      "sigla": "ST",
+      "valido": true
+    },
+    {
+      "codigo": 7181,
+      "lado": "izquierda",
+      "motivo": null,
+      "n_cortes": 17,
+      "n_vox": 7310,
+      "nombre": "Biceps Femoris Long Head",
+      "region": "muslo",
+      "sigla": "BF",
+      "valido": true
+    },
+    {
+      "codigo": 7182,
+      "lado": "derecha",
+      "motivo": null,
+      "n_cortes": 17,
+      "n_vox": 7447,
+      "nombre": "Biceps Femoris Long Head",
+      "region": "muslo",
+      "sigla": "BF",
+      "valido": true
+    },
+    {
+      "codigo": 7191,
+      "lado": "izquierda",
+      "motivo": null,
+      "n_cortes": 18,
+      "n_vox": 5450,
+      "nombre": "Biceps Femoris Short Head",
+      "region": "muslo",
+      "sigla": null,
+      "valido": true
+    },
+    {
+      "codigo": 7192,
+      "lado": "derecha",
+      "motivo": null,
+      "n_cortes": 14,
+      "n_vox": 3506,
+      "nombre": "Biceps Femoris Short Head",
+      "region": "muslo",
+      "sigla": null,
+      "valido": true
+    },
+    {
+      "codigo": 7201,
+      "lado": "izquierda",
+      "motivo": null,
+      "n_cortes": 22,
+      "n_vox": 18811,
+      "nombre": "Adductor Magnus",
+      "region": "muslo",
+      "sigla": "AM",
+      "valido": true
+    },
+    {
+      "codigo": 7202,
+      "lado": "derecha",
+      "motivo": null,
+      "n_cortes": 21,
+      "n_vox": 19584,
+      "nombre": "Adductor Magnus",
+      "region": "muslo",
+      "sigla": "AM",
+      "valido": true
+    },
+    {
+      "codigo": 7211,
+      "lado": "izquierda",
+      "motivo": null,
+      "n_cortes": 11,
+      "n_vox": 6506,
+      "nombre": "Adductor Longus",
+      "region": "muslo",
+      "sigla": "AL",
+      "valido": true
+    },
+    {
+      "codigo": 7212,
+      "lado": "derecha",
+      "motivo": null,
+      "n_cortes": 12,
+      "n_vox": 7677,
+      "nombre": "Adductor Longus",
+      "region": "muslo",
+      "sigla": "AL",
+      "valido": true
+    },
+    {
+      "codigo": 7221,
+      "lado": "izquierda",
+      "motivo": null,
+      "n_cortes": 9,
+      "n_vox": 5331,
+      "nombre": "Adductor Brevis",
+      "region": "muslo",
+      "sigla": null,
+      "valido": true
+    },
+    {
+      "codigo": 7222,
+      "lado": "derecha",
+      "motivo": null,
+      "n_cortes": 11,
+      "n_vox": 5418,
+      "nombre": "Adductor Brevis",
+      "region": "muslo",
+      "sigla": null,
+      "valido": true
+    }
+  ],
+  "regiones_aceptadas": [
+    "pelvis",
+    "muslo"
+  ],
+  "regiones_rechazadas": [
+    {
+      "motivo": "menos de 2 músculos con >= 200 vóxeles en cortes contiguos",
+      "region": "tronco"
+    }
+  ],
+  "rejilla": "igual",
+  "tiempo_segmentacion_s": 74.6
+}
