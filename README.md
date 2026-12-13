@@ -1,2 +1,2 @@
-# bits
-bits chinese credit score >>>> 
+# Femora
+Assistent d'anàlisi d'imatges de RM per malalties neuromusculars.
