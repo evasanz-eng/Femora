@@ -1,5 +1,7 @@
 # Femora
 
+**Instalación paso a paso (para principiantes): [GUIA_INSTALACION.md](GUIA_INSTALACION.md)**
+
 Interfaz de escritorio para el análisis de resonancias musculares (MuscleDecode). Herramienta de apoyo a la investigación; no es un diagnóstico.
 
 ## Contenido de esta carpeta
