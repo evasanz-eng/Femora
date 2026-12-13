@@ -1,6 +1,6 @@
 # Femora
 
-## bitsxlaMarató 2026
+### bitsxlaMarató 2026
 
 #### Inspiració
 La marató de TV3 d'enguany està dedicada a les malalties neurodegeneratives i neuromuscular. Des de Vall d'Hebron ens han proposat crear una eina per identificar malalties neuromusculars a partir d'imatges de ressonància magnètica.
