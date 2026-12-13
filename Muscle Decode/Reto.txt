@@ -1,0 +1,20 @@
+MuscleDecode: desxifrant la ressonància muscular a nens amb malalties neuromusculars rares
+Podem intrepretar el que ens expliquen els músculs? Les malalties neuromusculars deixen pistes en les imatges de ressonància magnètica. Alguns músculs acumulen greix, d'altres presenten inflamació o atròfia, i sovint aquestes alteracions segueixen patrons característics que poden ajudar a comprendre i identificar diferents malalties. Però reconèixer aquests patrons no és fàcil: requereix experiència, una observació detallada i la capacitat d'identificar anomalies característiques de malalties que el metge pot ser no havia vist mai. El repte consisteix a desenvolupar una eina capaç d'analitzar ressonàncies musculars, identificar alteracions i transformar allò que veu en una descripció clara i estructurada. Aquesta eina hauria d’ajudar a descriure patrons que, en el futur, podrien ajudar els professionals sanitaris a interpretar les imatges amb més precisió, rapidesa i objectivitat. Ens podeu ajudar a desxifrar el llenguatge dels músculs?
+Proposa: Vall d'Hebron
+
+Punt de vista tecnològic
+Com podem transformar una imatge mèdica en una descripció comprensible de les anomalies que conté? Us proposem desenvolupar una eina capaç d'analitzar imatges de ressonància magnètica muscular de malalts pediàtrics amb malalties neuromuscular infreqüents i identificar i descriure les alteracions presents, de manera similar a com ho faria un especialista. La vostra solució, per example, podria combinar visió per computador, processament d'imatges mèdiques, aprenentatge automàtic, intel·ligència artificial generativa, etc. per tal d’aconseguir que el sistema: 
+
+Reconegui les estructures musculars: identifiqui músculs o grups musculars en imatges de ressonància magnètica. 
+Detecti anomalies: alteracions en la intensitat del senyal T1 que mesura la infiltració grassa o atròfia muscular 
+Identifiqui patrons: analitzi la distribució de les anomalies i reconegui quins músculs estan afectats i quins es troben preservats. 
+Generi descripcions automàtiques: transformi els resultats de l'anàlisi en un informe estructurat, utilitzant llenguatge mèdic comprensible. 
+Faciliti la interpretació: compari la descripció obtinguda amb descripcions existents. 
+No cal resoldre TOT el problema! Els equips podran concentrar-se en una part del procés o combinar diferents tecnologies per construir un prototip funcional.
+
+
+Punt de vista salut
+Dues malalties neuromusculars poden causar símptomes semblants en un nen i, en canvi, afectar músculs diferents. La ressonància permet veure-ho: en un múscul, el greix pot haver substituït part del teixit muscular, mentre que el múscul del costat es conserva gairebé intacte. Saber quins músculs estan afectats i quins es conserven dona pistes per orientar el diagnòstic. Aques diagnòstic pot ajudar a millorar la vida del pacient, les seves cures i evitar nou malalts a la seva familia.
+Reconèixer aquests patrons costa, fins i tot als especialistes. Hi ha cents de malalties diferents i algunes malalties són tan rares que potser és el primer cop que en veuen un cas, i la informació està repartida entre molts articles científics.
+El repte és crear una eina que descrigui, múscul per múscul i amb paraules clares, què es veu a la ressonància. Així, els professionals podran comparar la imatge amb altres casos i amb el que s’ha publicat, i tindran més pistes per arribar al diagnòstic.
+

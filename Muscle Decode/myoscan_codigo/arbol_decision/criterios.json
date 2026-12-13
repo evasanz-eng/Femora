@@ -1,0 +1,1337 @@
+{
+ "version": "1",
+ "fuentes": {
+  "T2": "Tabla2_WB-MRI.md",
+  "TC": "experimentos/EXP02_matriz_patrones/fuentes/tabla_comparativa_RM.txt"
+ },
+ "signos_validos": [
+  "borde_sol_gemelos",
+  "target_RF",
+  "VL_periferico_centro_respetado",
+  "trefoil",
+  "AL_hipertrofia"
+ ],
+ "candidatas": [
+  {
+   "id": "COL6_clasico",
+   "gen": "COL6",
+   "nombre": "COL6 clásico",
+   "origen": "nucleo"
+  },
+  {
+   "id": "COL6_temprano",
+   "gen": "COL6",
+   "nombre": "COL6 fases tempranas",
+   "origen": "nucleo"
+  },
+  {
+   "id": "DMD",
+   "gen": "DMD",
+   "nombre": "DMD",
+   "origen": "nucleo"
+  },
+  {
+   "id": "LAMA2",
+   "gen": "LAMA2",
+   "nombre": "LAMA2-CMD / LGMDR23",
+   "origen": "nucleo"
+  },
+  {
+   "id": "LMNA_EDMD",
+   "gen": "LMNA",
+   "nombre": "LMNA EDMD",
+   "origen": "nucleo"
+  },
+  {
+   "id": "LMNA_LCMD",
+   "gen": "LMNA",
+   "nombre": "LMNA L-CMD",
+   "origen": "nucleo"
+  },
+  {
+   "id": "RYR1_tipico",
+   "gen": "RYR1",
+   "nombre": "RYR1 típico",
+   "origen": "nucleo"
+  },
+  {
+   "id": "RYR1_atipico",
+   "gen": "RYR1",
+   "nombre": "RYR1 atípico",
+   "origen": "nucleo"
+  },
+  {
+   "id": "SMA",
+   "gen": "SMA",
+   "nombre": "SMA (tipos II/III)",
+   "origen": "nucleo"
+  },
+  {
+   "id": "TK2",
+   "gen": "TK2",
+   "nombre": "TK2",
+   "origen": "nucleo"
+  },
+  {
+   "id": "TPM3",
+   "gen": "TPM3",
+   "nombre": "TPM3",
+   "origen": "nucleo"
+  },
+  {
+   "id": "TTN",
+   "gen": "TTN",
+   "nombre": "TTN",
+   "origen": "nucleo"
+  },
+  {
+   "id": "SEPN1",
+   "gen": "SEPN1",
+   "nombre": "SEPN1",
+   "origen": "distractor_tabla2"
+  },
+  {
+   "id": "DNM2",
+   "gen": "DNM2",
+   "nombre": "DNM2",
+   "origen": "distractor_tabla2"
+  },
+  {
+   "id": "TPM2",
+   "gen": "TPM2",
+   "nombre": "TPM2",
+   "origen": "distractor_tabla2"
+  },
+  {
+   "id": "GAA",
+   "gen": "GAA",
+   "nombre": "GAA",
+   "origen": "distractor_tabla2"
+  }
+ ],
+ "criterios": [
+  {
+   "id": "C01",
+   "nodo": "N1",
+   "tipo": "P",
+   "descripcion": "Signo borde hiperintenso sóleo/gemelos con TA conservado",
+   "condicion": {
+    "op": "all",
+    "args": [
+     {
+      "op": "signo",
+      "s": "borde_sol_gemelos"
+     },
+     {
+      "op": "conservado",
+      "m": "TA"
+     }
+    ]
+   },
+   "a_favor": [
+    "COL6_clasico"
+   ],
+   "en_contra": [],
+   "citas": [
+    {
+     "fuente": "T2",
+     "texto": "Borde hiperintenso entre sóleo y MG-LG"
+    },
+    {
+     "fuente": "TC",
+     "texto": "gemelos (borde"
+    }
+   ],
+   "confianza": "media",
+   "nota": "Opus: media (solo PDF + T2 indirecta). La cita TC de Opus 'gemelos (borde con sóleo)' está partida en varias líneas del .txt; se cita solo 'gemelos (borde'. 'SPARED: TA' de T2 no se cita aparte."
+  },
+  {
+   "id": "C02",
+   "nodo": "N1",
+   "tipo": "P",
+   "descripcion": "Signo target en RF",
+   "condicion": {
+    "op": "signo",
+    "s": "target_RF"
+   },
+   "a_favor": [
+    "COL6_clasico"
+   ],
+   "en_contra": [],
+   "citas": [
+    {
+     "fuente": "T2",
+     "texto": "RF (sombra vertical)"
+    },
+    {
+     "fuente": "TC",
+     "texto": "COL6: signo target / sandwich en RF"
+    }
+   ],
+   "confianza": "media",
+   "nota": "Opus: media (solo PDF + T2 indirecta). La cita TC viene de la línea 133 del .txt."
+  },
+  {
+   "id": "C03",
+   "nodo": "N1",
+   "tipo": "P",
+   "descripcion": "VL con afectación periférica y centro respetado",
+   "condicion": {
+    "op": "signo",
+    "s": "VL_periferico_centro_respetado"
+   },
+   "a_favor": [
+    "COL6_clasico"
+   ],
+   "en_contra": [],
+   "citas": [
+    {
+     "fuente": "T2",
+     "texto": "VL (banda en «rollo de bizcocho»)"
+    },
+    {
+     "fuente": "TC",
+     "texto": "Centro del VL;"
+    },
+    {
+     "fuente": "TC",
+     "texto": "(VL) periférico;"
+    }
+   ],
+   "confianza": "alta",
+   "nota": "Opus: alta (Bethlem). La cita TC 'Vasto lateral (VL) periférico' está partida en líneas del .txt; se citan los fragmentos de una línea."
+  },
+  {
+   "id": "C04",
+   "nodo": "N1",
+   "tipo": "P",
+   "descripcion": "Signo hipertrofia de aductor largo",
+   "condicion": {
+    "op": "signo",
+    "s": "AL_hipertrofia"
+   },
+   "a_favor": [
+    "SMA"
+   ],
+   "en_contra": [],
+   "citas": [
+    {
+     "fuente": "T2",
+     "texto": "AL (hipertrofia)"
+    },
+    {
+     "fuente": "T2",
+     "texto": "Aductor largo aumentado de tamaño"
+    }
+   ],
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "id": "C05",
+   "nodo": "N1",
+   "tipo": "P",
+   "descripcion": "Signo trefoil, o AM afectado con SART, GRAC y AL conservados y AM > RF",
+   "condicion": {
+    "op": "any",
+    "args": [
+     {
+      "op": "signo",
+      "s": "trefoil"
+     },
+     {
+      "op": "all",
+      "args": [
+       {
+        "op": "afectado",
+        "m": "AM"
+       },
+       {
+        "op": "conservado",
+        "m": "SART"
+       },
+       {
+        "op": "conservado",
+        "m": "GRAC"
+       },
+       {
+        "op": "conservado",
+        "m": "AL"
+       },
+       {
+        "op": "mayor",
+        "a": "AM",
+        "b": "RF"
+       }
+      ]
+     }
+    ]
+   },
+   "a_favor": [
+    "DMD"
+   ],
+   "en_contra": [],
+   "citas": [
+    {
+     "fuente": "TC",
+     "texto": "Aductor mayor"
+    },
+    {
+     "fuente": "TC",
+     "texto": "primero; después"
+    },
+    {
+     "fuente": "TC",
+     "texto": "Sartorio, gracilis,"
+    },
+    {
+     "fuente": "TC",
+     "texto": "Patrón trefoil"
+    }
+   ],
+   "confianza": "media",
+   "nota": "Opus: media; alta solo para 2-9 años (TC). La edad no entra en la condición: el árbol solo la usa como aviso. DMD no está en T2, así que toda la cita es de TC."
+  },
+  {
+   "id": "C06",
+   "nodo": "N1",
+   "tipo": "P",
+   "descripcion": "SART afectado con RF, AL y GRAC conservados",
+   "condicion": {
+    "op": "all",
+    "args": [
+     {
+      "op": "afectado",
+      "m": "SART"
+     },
+     {
+      "op": "conservado",
+      "m": "RF"
+     },
+     {
+      "op": "conservado",
+      "m": "AL"
+     },
+     {
+      "op": "conservado",
+      "m": "GRAC"
+     }
+    ]
+   },
+   "a_favor": [
+    "SEPN1"
+   ],
+   "en_contra": [
+    "COL6_clasico",
+    "COL6_temprano",
+    "LMNA_EDMD",
+    "SMA"
+   ],
+   "citas": [
+    {
+     "fuente": "T2",
+     "texto": "Sartorius > GA, SM, BF, posible VL"
+    }
+   ],
+   "confianza": "media",
+   "nota": "La celda T2 tiene 'SPARED: RF, AL, gracilis' en la línea siguiente; la cita recoge solo la parte afectada."
+  },
+  {
+   "id": "C07",
+   "nodo": "N2",
+   "tipo": "D",
+   "descripcion": "RF, AL y GRAC conservados y al menos uno de VL, VM o AM afectado",
+   "condicion": {
+    "op": "all",
+    "args": [
+     {
+      "op": "conservado",
+      "m": "RF"
+     },
+     {
+      "op": "conservado",
+      "m": "AL"
+     },
+     {
+      "op": "conservado",
+      "m": "GRAC"
+     },
+     {
+      "op": "any",
+      "args": [
+       {
+        "op": "afectado",
+        "m": "VL"
+       },
+       {
+        "op": "afectado",
+        "m": "VM"
+       },
+       {
+        "op": "afectado",
+        "m": "AM"
+       }
+      ]
+     }
+    ]
+   },
+   "a_favor": [
+    "RYR1_tipico",
+    "SEPN1"
+   ],
+   "en_contra": [
+    "DMD",
+    "COL6_clasico"
+   ],
+   "citas": [
+    {
+     "fuente": "T2",
+     "texto": "VL, VM, GA, SM (ST/sartorius variable)"
+    },
+    {
+     "fuente": "TC",
+     "texto": "Diferencian de DMD y COL6 (RF afectado)"
+    }
+   ],
+   "confianza": "media-alta",
+   "nota": "RYR1 mapeado a RYR1_tipico porque la celda T2 citada es la fila típica. GA = AM. La parte 'RF afectado' de la cita TC es la contradicción, no la condición."
+  },
+  {
+   "id": "C08",
+   "nodo": "N4",
+   "tipo": "D",
+   "descripcion": "SOL afectado con TA, PL y LG conservados",
+   "condicion": {
+    "op": "all",
+    "args": [
+     {
+      "op": "afectado",
+      "m": "SOL"
+     },
+     {
+      "op": "conservado",
+      "m": "TA"
+     },
+     {
+      "op": "conservado",
+      "m": "PL"
+     },
+     {
+      "op": "conservado",
+      "m": "LG"
+     }
+    ]
+   },
+   "a_favor": [
+    "RYR1_tipico"
+   ],
+   "en_contra": [
+    "DNM2",
+    "TPM2"
+   ],
+   "citas": [
+    {
+     "fuente": "T2",
+     "texto": "Sóleo, TP, flex digit."
+    },
+    {
+     "fuente": "T2",
+     "texto": "**SPARED:** TA, peroneo, MG, LG"
+    }
+   ],
+   "confianza": "media",
+   "nota": "MG no está en la condición por el conflicto RYR1-MG (TC dice gemelo medial, T2 dice MG conservado). 'peroneo' de T2 se traduce como PL: es una duda de mapeo, confirmar."
+  },
+  {
+   "id": "C09",
+   "nodo": "N4",
+   "tipo": "D",
+   "descripcion": "MG > LG y SOL afectado con TA conservado",
+   "condicion": {
+    "op": "all",
+    "args": [
+     {
+      "op": "mayor",
+      "a": "MG",
+      "b": "LG"
+     },
+     {
+      "op": "afectado",
+      "m": "SOL"
+     },
+     {
+      "op": "conservado",
+      "m": "TA"
+     }
+    ]
+   },
+   "a_favor": [
+    "LMNA_EDMD"
+   ],
+   "en_contra": [
+    "TK2"
+   ],
+   "citas": [
+    {
+     "fuente": "T2",
+     "texto": "MG > LG, sóleo"
+    },
+    {
+     "fuente": "T2",
+     "texto": "**SPARED:** TA, TP"
+    }
+   ],
+   "confianza": "media",
+   "nota": "La cita TC de Opus 'MG > LG' (l.122) está partida entre líneas del .txt y no se usa. La contradicción en TK2 no tiene cita propia en la tabla de Opus."
+  },
+  {
+   "id": "C10",
+   "nodo": "N3",
+   "tipo": "S",
+   "descripcion": "(VL, VM o VI) afectado y AM afectado, con GRAC y SART conservados",
+   "condicion": {
+    "op": "all",
+    "args": [
+     {
+      "op": "any",
+      "args": [
+       {
+        "op": "afectado",
+        "m": "VL"
+       },
+       {
+        "op": "afectado",
+        "m": "VM"
+       },
+       {
+        "op": "afectado",
+        "m": "VI"
+       }
+      ]
+     },
+     {
+      "op": "afectado",
+      "m": "AM"
+     },
+     {
+      "op": "conservado",
+      "m": "GRAC"
+     },
+     {
+      "op": "conservado",
+      "m": "SART"
+     }
+    ]
+   },
+   "a_favor": [
+    "LMNA_EDMD"
+   ],
+   "en_contra": [],
+   "citas": [
+    {
+     "fuente": "T2",
+     "texto": "Vastos, GA > RF, isquiotibiales"
+    },
+    {
+     "fuente": "T2",
+     "texto": "**SPARED:** gracilis, sartorius"
+    }
+   ],
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "id": "C11",
+   "nodo": "N3",
+   "tipo": "D",
+   "descripcion": "GRAC y SART conservados, (RF, VL, VM o VI) afectado y AM afectado",
+   "condicion": {
+    "op": "all",
+    "args": [
+     {
+      "op": "conservado",
+      "m": "GRAC"
+     },
+     {
+      "op": "conservado",
+      "m": "SART"
+     },
+     {
+      "op": "any",
+      "args": [
+       {
+        "op": "afectado",
+        "m": "RF"
+       },
+       {
+        "op": "afectado",
+        "m": "VL"
+       },
+       {
+        "op": "afectado",
+        "m": "VM"
+       },
+       {
+        "op": "afectado",
+        "m": "VI"
+       }
+      ]
+     },
+     {
+      "op": "afectado",
+      "m": "AM"
+     }
+    ]
+   },
+   "a_favor": [
+    "SMA"
+   ],
+   "en_contra": [
+    "SEPN1"
+   ],
+   "citas": [
+    {
+     "fuente": "T2",
+     "texto": "GA, cuádriceps"
+    },
+    {
+     "fuente": "T2",
+     "texto": "**SPARED:** gracilis, ST, sartorius"
+    }
+   ],
+   "confianza": "baja-media",
+   "nota": "ST se excluye de la condición por el conflicto SMA-ST (EXP02), tal como indica Opus. Cita de SMN1 muslo."
+  },
+  {
+   "id": "C12",
+   "nodo": "N4",
+   "tipo": "D",
+   "descripcion": "SOL o FDL afectado con MG, LG y TA conservados",
+   "condicion": {
+    "op": "all",
+    "args": [
+     {
+      "op": "any",
+      "args": [
+       {
+        "op": "afectado",
+        "m": "SOL"
+       },
+       {
+        "op": "afectado",
+        "m": "FDL"
+       }
+      ]
+     },
+     {
+      "op": "conservado",
+      "m": "MG"
+     },
+     {
+      "op": "conservado",
+      "m": "LG"
+     },
+     {
+      "op": "conservado",
+      "m": "TA"
+     }
+    ]
+   },
+   "a_favor": [
+    "SMA"
+   ],
+   "en_contra": [
+    "LMNA_EDMD",
+    "TK2"
+   ],
+   "citas": [
+    {
+     "fuente": "T2",
+     "texto": "Sóleo, flexor digit."
+    }
+   ],
+   "confianza": "media",
+   "nota": "La cita T2 dice 'flexor digit.'; se mapea a FDL (sigla de la lista). Duda de mapeo, confirmar."
+  },
+  {
+   "id": "C13",
+   "nodo": "N3",
+   "tipo": "S",
+   "descripcion": "AM afectado y AM de grado mayor o igual que todos los cuádriceps evaluables",
+   "condicion": {
+    "op": "all",
+    "args": [
+     {
+      "op": "afectado",
+      "m": "AM"
+     },
+     {
+      "op": "mayor_igual_todos",
+      "a": "AM",
+      "bs": [
+       "RF",
+       "VL",
+       "VM",
+       "VI"
+      ]
+     }
+    ]
+   },
+   "a_favor": [
+    "DMD"
+   ],
+   "en_contra": [],
+   "citas": [
+    {
+     "fuente": "TC",
+     "texto": "Aductor mayor"
+    },
+    {
+     "fuente": "TC",
+     "texto": "primero; después"
+    }
+   ],
+   "confianza": "media",
+   "nota": "Cuádriceps = RF, VL, VM, VI. Cita de TC (DMD no está en T2)."
+  },
+  {
+   "id": "C14",
+   "nodo": "N4",
+   "tipo": "S",
+   "descripcion": "TA conservado con SOL afectado (MG excluido por conflicto RYR1-MG; LG excluido porque RYR1 lo conserva)",
+   "condicion": {
+    "op": "all",
+    "args": [
+     {
+      "op": "conservado",
+      "m": "TA"
+     },
+     {
+      "op": "afectado",
+      "m": "SOL"
+     }
+    ]
+   },
+   "a_favor": [
+    "COL6_clasico",
+    "RYR1_tipico",
+    "LMNA_EDMD",
+    "SMA"
+   ],
+   "en_contra": [],
+   "citas": [
+    {
+     "fuente": "T2",
+     "texto": "MG > LG, sóleo"
+    },
+    {
+     "fuente": "T2",
+     "texto": "**SPARED:** TA, peroneo, MG, LG"
+    }
+   ],
+   "confianza": "media",
+   "nota": "Opus: poco específico. Opus no asigna nodo a C14 en su orden de nodos; se asigna N4 (pierna) por contenido. Duda de nodo, confirmar. COL6 mapeado a COL6_clasico. Corregido tras test 15: se retira MG (conflicto RYR1-MG) y LG (T2 lo da conservado en RYR1)."
+  },
+  {
+   "id": "C15a",
+   "nodo": "N5",
+   "tipo": "D",
+   "descripcion": "GMED mayor que GMAX",
+   "condicion": {
+    "op": "mayor",
+    "a": "GMED",
+    "b": "GMAX"
+   },
+   "a_favor": [
+    "LAMA2",
+    "SMA",
+    "LMNA_LCMD"
+   ],
+   "en_contra": [
+    "COL6_clasico",
+    "SEPN1"
+   ],
+   "citas": [
+    {
+     "fuente": "TC",
+     "texto": "menor y medio >"
+    },
+    {
+     "fuente": "T2",
+     "texto": "Glu med, m > GluM"
+    },
+    {
+     "fuente": "T2",
+     "texto": "Glu med, m > M"
+    }
+   ],
+   "confianza": "media",
+   "nota": "La cita TC de LAMA2 'glúteo menor y medio > mayor' está partida en líneas del .txt; se cita el fragmento de una línea. LAMA2 solo tiene cita en TC."
+  },
+  {
+   "id": "C15b",
+   "nodo": "N5",
+   "tipo": "D",
+   "descripcion": "GMAX mayor que GMED",
+   "condicion": {
+    "op": "mayor",
+    "a": "GMAX",
+    "b": "GMED"
+   },
+   "a_favor": [
+    "COL6_clasico",
+    "SEPN1"
+   ],
+   "en_contra": [
+    "LAMA2",
+    "SMA",
+    "LMNA_LCMD"
+   ],
+   "citas": [
+    {
+     "fuente": "T2",
+     "texto": "Glu M > Glu med"
+    },
+    {
+     "fuente": "T2",
+     "texto": "3<br>* Glu M"
+    }
+   ],
+   "confianza": "media",
+   "nota": "Por instrucción, TK2 se quita de a_favor y pasa al criterio C15b_TK2 (tipo S). Para COL6 y SEPN1 el tipo es D. Confianza de Opus: media."
+  },
+  {
+   "id": "C15b_TK2",
+   "nodo": "N5",
+   "tipo": "S",
+   "descripcion": "GMAX mayor que GMED (variante de tipo S solo para TK2)",
+   "condicion": {
+    "op": "mayor",
+    "a": "GMAX",
+    "b": "GMED"
+   },
+   "a_favor": [
+    "TK2"
+   ],
+   "en_contra": [],
+   "citas": [
+    {
+     "fuente": "TC",
+     "texto": "Glúteo mayor,"
+    }
+   ],
+   "confianza": "baja",
+   "nota": "Criterio añadido: misma condición que C15b, tipo S, solo para TK2. en_contra vacío a propósito para no duplicar las contradicciones de C15b. Opus: baja para TK2."
+  },
+  {
+   "id": "C16",
+   "nodo": "N3",
+   "tipo": "S",
+   "descripcion": "RF, VL, VM y VI afectados con SART, GRAC y ST conservados",
+   "condicion": {
+    "op": "all",
+    "args": [
+     {
+      "op": "afectado",
+      "m": "RF"
+     },
+     {
+      "op": "afectado",
+      "m": "VL"
+     },
+     {
+      "op": "afectado",
+      "m": "VM"
+     },
+     {
+      "op": "afectado",
+      "m": "VI"
+     },
+     {
+      "op": "conservado",
+      "m": "SART"
+     },
+     {
+      "op": "conservado",
+      "m": "GRAC"
+     },
+     {
+      "op": "conservado",
+      "m": "ST"
+     }
+    ]
+   },
+   "a_favor": [
+    "LAMA2"
+   ],
+   "en_contra": [],
+   "citas": [
+    {
+     "fuente": "TC",
+     "texto": "Sartorio, gracilis,"
+    },
+    {
+     "fuente": "TC",
+     "texto": "semitendinoso"
+    },
+    {
+     "fuente": "TC",
+     "texto": "cuádriceps"
+    }
+   ],
+   "confianza": "media-baja",
+   "nota": "Opus cita 'grasa difusa en cuádriceps' partida en líneas del .txt; se citan fragmentos de una línea. Solo TC."
+  },
+  {
+   "id": "C17",
+   "nodo": "N3",
+   "tipo": "S",
+   "descripcion": "GMAX, VL, AM y SOL afectados con GRAC y SART conservados",
+   "condicion": {
+    "op": "all",
+    "args": [
+     {
+      "op": "afectado",
+      "m": "GMAX"
+     },
+     {
+      "op": "afectado",
+      "m": "VL"
+     },
+     {
+      "op": "afectado",
+      "m": "AM"
+     },
+     {
+      "op": "afectado",
+      "m": "SOL"
+     },
+     {
+      "op": "conservado",
+      "m": "GRAC"
+     },
+     {
+      "op": "conservado",
+      "m": "SART"
+     }
+    ]
+   },
+   "a_favor": [
+    "TTN"
+   ],
+   "en_contra": [],
+   "citas": [
+    {
+     "fuente": "TC",
+     "texto": "Glúteos, VL,"
+    },
+    {
+     "fuente": "TC",
+     "texto": "Gracilis, sartorio"
+    }
+   ],
+   "confianza": "baja",
+   "nota": "Solo TC (pies truncados, baja)."
+  },
+  {
+   "id": "C18",
+   "nodo": "N4",
+   "tipo": "S",
+   "descripcion": "LG mayor que MG y VL afectado",
+   "condicion": {
+    "op": "all",
+    "args": [
+     {
+      "op": "mayor",
+      "a": "LG",
+      "b": "MG"
+     },
+     {
+      "op": "afectado",
+      "m": "VL"
+     }
+    ]
+   },
+   "a_favor": [
+    "TK2"
+   ],
+   "en_contra": [
+    "LMNA_EDMD",
+    "DNM2"
+   ],
+   "citas": [
+    {
+     "fuente": "TC",
+     "texto": "VL periférico,"
+    },
+    {
+     "fuente": "TC",
+     "texto": "cabeza lateral del"
+    },
+    {
+     "fuente": "T2",
+     "texto": "MG > LG, sóleo"
+    },
+    {
+     "fuente": "T2",
+     "texto": "* MG > LG"
+    }
+   ],
+   "confianza": "baja",
+   "nota": "Las citas T2 de MG > LG respaldan las contradicciones en LMNA_EDMD y DNM2, no la condición a favor de TK2."
+  },
+  {
+   "id": "C19",
+   "nodo": "N2",
+   "tipo": "X",
+   "descripcion": "RF afectado con grado al menos 3",
+   "condicion": {
+    "op": "afectado",
+    "m": "RF",
+    "min": 3
+   },
+   "a_favor": [
+    "COL6_clasico",
+    "DMD"
+   ],
+   "en_contra": [
+    "RYR1_tipico",
+    "SEPN1",
+    "COL6_temprano",
+    "LMNA_LCMD"
+   ],
+   "citas": [
+    {
+     "fuente": "T2",
+     "texto": "**SPARED:** RF, AL, gracilis"
+    },
+    {
+     "fuente": "T2",
+     "texto": "**SPARED:** RF, AL, sartorius, gracilis"
+    },
+    {
+     "fuente": "T2",
+     "texto": "**SPARED:** RF, sartorius, gracilis"
+    },
+    {
+     "fuente": "TC",
+     "texto": "Diferencian de DMD y COL6 (RF afectado)"
+    }
+   ],
+   "confianza": "media-alta",
+   "nota": "Tipo X con a_favor en COL6_clasico y DMD, tal como indica la tabla de Opus. Las citas SPARED son de RYR1/SEPN1 (muslo), COL6 temprano y LMNA L-CMD."
+  },
+  {
+   "id": "C20",
+   "nodo": "N2",
+   "tipo": "X",
+   "descripcion": "GRAC afectado con grado al menos 3",
+   "condicion": {
+    "op": "afectado",
+    "m": "GRAC",
+    "min": 3
+   },
+   "a_favor": [],
+   "en_contra": [
+    "COL6_clasico",
+    "DMD",
+    "LAMA2",
+    "LMNA_EDMD",
+    "RYR1_tipico",
+    "SEPN1",
+    "SMA",
+    "TTN",
+    "DNM2"
+   ],
+   "citas": [
+    {
+     "fuente": "TC",
+     "texto": "RF, AL y gracilis"
+    },
+    {
+     "fuente": "TC",
+     "texto": "sartorio, gracilis,"
+    },
+    {
+     "fuente": "T2",
+     "texto": "**SPARED:** gracilis, sartorius"
+    },
+    {
+     "fuente": "T2",
+     "texto": "**SPARED:** sartorius, gracilis"
+    }
+   ],
+   "confianza": "media",
+   "nota": "La fila COL6 de T2 no menciona gracilis en muslo (solo la fase temprana), así que la conservación de COL6 viene de TC. COL6 mapeado a COL6_clasico."
+  },
+  {
+   "id": "C21",
+   "nodo": "N2",
+   "tipo": "X",
+   "descripcion": "SART afectado con grado al menos 2",
+   "condicion": {
+    "op": "afectado",
+    "m": "SART"
+   },
+   "a_favor": [
+    "SEPN1",
+    "RYR1_atipico"
+   ],
+   "en_contra": [
+    "COL6_clasico",
+    "DMD",
+    "LAMA2",
+    "LMNA_EDMD",
+    "SMA",
+    "TTN",
+    "DNM2"
+   ],
+   "citas": [
+    {
+     "fuente": "T2",
+     "texto": "* Sartorius, ST"
+    },
+    {
+     "fuente": "T2",
+     "texto": "**SPARED:** sartorius, gracilis"
+    },
+    {
+     "fuente": "T2",
+     "texto": "**SPARED:** gracilis, sartorius"
+    },
+    {
+     "fuente": "T2",
+     "texto": "**SPARED:** gracilis, ST, sartorius"
+    }
+   ],
+   "confianza": "media",
+   "nota": "Umbral ≥2 por defecto de 'afectado'. Las citas SPARED respaldan la conservación en las candidatas en contra."
+  },
+  {
+   "id": "C22",
+   "nodo": "N6",
+   "tipo": "S",
+   "descripcion": "Gradiente regional pierna mayor que muslo",
+   "condicion": {
+    "op": "region_mayor",
+    "mayor": "pierna",
+    "menor": "muslo"
+   },
+   "a_favor": [
+    "DNM2",
+    "TPM2",
+    "RYR1_atipico",
+    "LMNA_LCMD"
+   ],
+   "en_contra": [
+    "SEPN1",
+    "LMNA_EDMD",
+    "GAA",
+    "LAMA2"
+   ],
+   "citas": [
+    {
+     "fuente": "T2",
+     "texto": "2/3<br>* SM > ST > VI > VL"
+    },
+    {
+     "fuente": "T2",
+     "texto": "4<br>* Sóleo, TA, peroneo"
+    },
+    {
+     "fuente": "T2",
+     "texto": "1/2<br>* Sartorius, ST"
+    },
+    {
+     "fuente": "T2",
+     "texto": "2/3<br>* Peroneo > TA, TP"
+    },
+    {
+     "fuente": "T2",
+     "texto": "3<br>* Sartorius > GA"
+    },
+    {
+     "fuente": "TC",
+     "texto": "proximal en"
+    }
+   ],
+   "confianza": "baja",
+   "nota": "Desactivado si el origen de los grados es IRG (no hay conversión definida). Los valores de muslo y pierna son rangos de la tabla; el motor los toma de la entrada regional (regiones_grado). LAMA2 en contra se respalda solo con TC ('Afectación proximal')."
+  },
+  {
+   "id": "C23",
+   "nodo": "N3",
+   "tipo": "S",
+   "descripcion": "SM mayor que ST, con SART y GRAC conservados y MG mayor que LG",
+   "condicion": {
+    "op": "all",
+    "args": [
+     {
+      "op": "mayor",
+      "a": "SM",
+      "b": "ST"
+     },
+     {
+      "op": "conservado",
+      "m": "SART"
+     },
+     {
+      "op": "conservado",
+      "m": "GRAC"
+     },
+     {
+      "op": "mayor",
+      "a": "MG",
+      "b": "LG"
+     }
+    ]
+   },
+   "a_favor": [
+    "DNM2"
+   ],
+   "en_contra": [],
+   "citas": [
+    {
+     "fuente": "T2",
+     "texto": "SM > ST > VI > VL"
+    },
+    {
+     "fuente": "T2",
+     "texto": "* MG > LG"
+    }
+   ],
+   "confianza": "media",
+   "nota": "Opus no asigna nodo a C23 en su orden de nodos; se asigna N3 (muslo) por contenido. Duda de nodo, confirmar."
+  },
+  {
+   "id": "C24",
+   "nodo": "N2",
+   "tipo": "D",
+   "descripcion": "TA afectado con grado al menos 2",
+   "condicion": {
+    "op": "afectado",
+    "m": "TA"
+   },
+   "a_favor": [
+    "DNM2",
+    "RYR1_atipico"
+   ],
+   "en_contra": [
+    "COL6_clasico",
+    "LMNA_EDMD",
+    "RYR1_tipico",
+    "SMA"
+   ],
+   "citas": [
+    {
+     "fuente": "T2",
+     "texto": "Sóleo, TA, peroneo"
+    },
+    {
+     "fuente": "T2",
+     "texto": "Peroneo > TA, TP"
+    },
+    {
+     "fuente": "T2",
+     "texto": "**SPARED:** TA, TP"
+    },
+    {
+     "fuente": "T2",
+     "texto": "**SPARED:** TA, peroneo, MG, LG"
+    }
+   ],
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "id": "C25",
+   "nodo": "N4",
+   "tipo": "S",
+   "descripcion": "PL y SOL afectados con RF de grado 2 o menos",
+   "condicion": {
+    "op": "all",
+    "args": [
+     {
+      "op": "afectado",
+      "m": "PL"
+     },
+     {
+      "op": "afectado",
+      "m": "SOL"
+     },
+     {
+      "op": "not",
+      "arg": {
+       "op": "afectado",
+       "m": "RF",
+       "min": 3
+      }
+     }
+    ]
+   },
+   "a_favor": [
+    "TPM2"
+   ],
+   "en_contra": [],
+   "citas": [
+    {
+     "fuente": "T2",
+     "texto": "Ext digit., sóleo, peroneo"
+    },
+    {
+     "fuente": "T2",
+     "texto": "RF, otros variable"
+    }
+   ],
+   "confianza": "baja",
+   "nota": "'RF ≤ 2' se escribe como not(afectado RF min 3), que es equivalente con lógica de tres valores. 'peroneo' mapeado a PL: duda de mapeo, como en C08."
+  },
+  {
+   "id": "C26",
+   "nodo": "N2",
+   "tipo": "D",
+   "descripcion": "AL afectado con grado al menos 2 y sin signo AL_hipertrofia",
+   "condicion": {
+    "op": "all",
+    "args": [
+     {
+      "op": "afectado",
+      "m": "AL"
+     },
+     {
+      "op": "not",
+      "arg": {
+       "op": "signo",
+       "s": "AL_hipertrofia"
+      }
+     }
+    ]
+   },
+   "a_favor": [
+    "GAA"
+   ],
+   "en_contra": [
+    "COL6_clasico",
+    "DMD",
+    "RYR1_tipico",
+    "SEPN1"
+   ],
+   "citas": [
+    {
+     "fuente": "T2",
+     "texto": "GA, AL, BF, SM"
+    },
+    {
+     "fuente": "TC",
+     "texto": "aductor largo;"
+    },
+    {
+     "fuente": "T2",
+     "texto": "**SPARED:** RF, AL, gracilis"
+    }
+   ],
+   "confianza": "media",
+   "nota": "Excluye el caso de hipertrofia de AL (signo AL_hipertrofia), que apunta a SMA."
+  }
+ ]
+}

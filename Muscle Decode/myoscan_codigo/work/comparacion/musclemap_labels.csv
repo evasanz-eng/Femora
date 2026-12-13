@@ -1,0 +1,114 @@
+label,nombre
+1101,Left Levator Scapulae
+1102,Right Levator Scapulae
+1111,Left Semispinalis Cervicis and Multifidus
+1112,Right Semispinalis Cervicis and Multifidus
+1121,Left Semispinalis Capitis
+1122,Right Semispinalis Capitis
+1131,Left Splenius Capitis
+1132,Right Splenius Capitis
+1141,Left Sternocleidomastoid
+1142,Right Sternocleidomastoid
+1151,Left Longus Colli
+1152,Right Longus Colli
+1161,Left Trapezius
+1162,Right Trapezius
+2101,Left Supraspinatus
+2102,Right Supraspinatus
+2111,Left Subscapularis
+2112,Right Subscapularis
+2121,Left Infraspinatus
+2122,Right Infraspinatus
+2141,Left Deltoid
+2142,Right Deltoid
+4101,Left Rhomboid
+4102,Right Rhomboid
+5101,Left Thoracolumbar Multifidus
+5102,Right Thoracolumbar Multifidus
+5111,Left Erector Spinae
+5112,Right Erector Spinae
+5121,Left Psoas Major
+5122,Right Psoas Major
+5131,Left Quadratus Lumborum
+5132,Right Quadratus Lumborum
+5141,Left Latissimus Dorsi
+5142,Right Latissimus Dorsi
+6101,Left Gluteus Minimus
+6102,Right Gluteus Minimus
+6111,Left Gluteus Medius
+6112,Right Gluteus Medius
+6121,Left Gluteus Maximus
+6122,Right Gluteus Maximus
+6131,Left Tensor Fasciae Latae
+6132,Right Tensor Fasciae Latae
+6141,Left Iliacus
+6142,Right Iliacus
+6151,Left Ilium
+6152,Right Ilium
+6160,Sacrum
+6171,Left Femur
+6172,Right Femur
+6181,Left Piriformis
+6182,Right Piriformis
+6191,Left Pectineus
+6192,Right Pectineus
+6201,Left Obturator Internus
+6202,Right Obturator Internus
+6211,Left Obturator Externus
+6212,Right Obturator Externus
+6221,Left Gemelli and Quadratus Femoris
+6222,Right Gemelli and Quadratus Femoris
+7101,Left Vastus Lateralis
+7102,Right Vastus Lateralis
+7111,Left Vastus Intermedius
+7112,Right Vastus Intermedius
+7121,Left Vastus Medialis
+7122,Right Vastus Medialis
+7131,Left Rectus Femoris
+7132,Right Rectus Femoris
+7141,Left Sartorius
+7142,Right Sartorius
+7151,Left Gracilis
+7152,Right Gracilis
+7161,Left Semimembranosus
+7162,Right Semimembranosus
+7171,Left Semitendinosus
+7172,Right Semitendinosus
+7181,Left Biceps Femoris Long Head
+7182,Right Biceps Femoris Long Head
+7191,Left Biceps Femoris Short Head
+7192,Right Biceps Femoris Short Head
+7201,Left Adductor Magnus
+7202,Right Adductor Magnus
+7211,Left Adductor Longus
+7212,Right Adductor Longus
+7221,Left Adductor Brevis
+7222,Right Adductor Brevis
+7231,Left Patella
+7232,Right Patella
+8101,Left Tibialis Anterior
+8102,Right Tibialis Anterior
+8111,Left Tibialis Posterior
+8112,Right Tibialis Posterior
+8121,Left Peroneus Longus
+8122,Right Peroneus Longus
+8131,Left Soleus
+8132,Right Soleus
+8141,Left Medial Gastrocnemius
+8142,Right Medial Gastrocnemius
+8151,Left Lateral Gastrocnemius
+8152,Right Lateral Gastrocnemius
+8161,Left Tibia
+8162,Right Tibia
+8171,Left Fibula
+8172,Right Fibula
+8181,Left Flexor Hallucis Longus
+8182,Right Flexor Hallucis Longus
+8191,Left Extensor Digitorum Longus
+8192,Right Extensor Digitorum Longus
+8201,Left Flexor Digitorum Longus
+8202,Right Flexor Digitorum Longus
+8211,Left Popliteus
+8212,Right Popliteus
+8221,Left Plantaris
+8222,Right Plantaris
