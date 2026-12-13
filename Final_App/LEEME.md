@@ -4,7 +4,7 @@ Interfaz de escritorio para el análisis de resonancias musculares (MuscleDecode
 
 ## Contenido de esta carpeta
 
-- `femora` — binario de la interfaz (PyInstaller). **No está en git** por su tamaño (~205 MB, mayor que el límite de 100 MB de GitHub). Se distribuye aparte.
+- `femora` — binario de la interfaz (PyInstaller). **No está en git** por su tamaño (~215 MB). Descárgalo de la release: https://github.com/evasanz-eng/bits/releases/tag/v0.1-demo
 - `femora.sh` — lanzador. Usa `./femora` si existe; si no, el entorno de desarrollo `femora_app/.venv`.
 - `femora_app/` — código de la interfaz (`app.py`, `exportar.py`, `web/`, tests).
 - `pipeline_completa/` — pipeline m1–m9 (código y contratos, sin datos de ejemplo).
@@ -12,7 +12,7 @@ Interfaz de escritorio para el análisis de resonancias musculares (MuscleDecode
 
 ## Cómo lanzarla
 
-1. Coloca el binario `femora` en esta carpeta (junto a `femora.sh`).
+1. Descarga `femora` de la release (enlace arriba) y colócalo en esta carpeta, junto a `femora.sh`.
 2. Dale permisos de ejecución una vez: `chmod +x femora femora.sh`.
 3. Doble clic en `femora` o ejecuta `./femora.sh` desde un terminal.
 
