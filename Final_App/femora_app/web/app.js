@@ -20,7 +20,7 @@
   function $(id) { return document.getElementById(id); }
 
   function esc(s) {
-    return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+    return String(s == null ? '' : window.MYO_I18N.TP(String(s))).replace(/[&<>"]/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
     });
   }
@@ -383,7 +383,7 @@
   }
 
   function pintaAviso() {
-    $('aviso').textContent = (D.avisos_obligatorios || []).join(' ');
+    $('aviso').textContent = (D.avisos_obligatorios || []).map(window.MYO_I18N.TP).join(' ');
   }
 
   function pintaCalidad() {

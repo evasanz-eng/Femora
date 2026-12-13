@@ -33,7 +33,7 @@ TMP = os.environ.get(
     "/tmp/claude-1000/-home-pepe-Escritorio-01-Universidad-Hackthon/"
     "9419c060-0eb6-496c-9f27-cd0c42fa24bc/scratchpad/gui_it",
 )
-AVISO_INICIO = "Herramienta de apoyo en investigación"
+AVISO_INICIO = "Eina de suport en recerca"
 TIMEOUT_RESULTADO = 120
 TIMEOUT_CARGA = 60
 
@@ -145,7 +145,7 @@ def ejecutar(ventana):
     anotar("texto 'Estat global' (idioma por defecto catalán)", "Estat global" in estado, estado[:80])
     anotar("alias en el estado", ALIAS in estado)
     aviso = js(ventana, "document.getElementById('aviso').textContent") or ""
-    anotar("aviso 'Herramienta de apoyo en investigación'", AVISO_INICIO in aviso, aviso.strip()[:80])
+    anotar("aviso 'Eina de suport en recerca'", AVISO_INICIO in aviso, aviso.strip()[:80])
     src = js(ventana, "document.getElementById('overlay').getAttribute('src') || ''") or ""
     anotar("imagen overlay data:image/png;base64", src.startswith("data:image/png;base64,"), src[:30])
     filas = js(ventana, "document.querySelectorAll('#tbody tr').length")

@@ -376,5 +376,67 @@
     return ESTADOS[s] ? T(ESTADOS[s]) : (s == null ? '—' : s);
   }
 
-  window.MYO_I18N = { DICC: DICC, T: T, fijarIdioma: fijarIdioma, estadoTxt: estadoTxt, idioma: function () { return idioma; } };
+  // Textos que genera el pipeline (en castellano) y que se muestran en pantalla.
+  // Se traducen solo al catalán; el resto sigue igual. Las claves son el texto exacto del pipeline.
+  var PIPE_CA = {
+    'Sin referencia manual: los músculos no se han comparado con una segmentación hecha a mano.': 'Sense referència manual: els músculs no s\'han comparat amb una segmentació feta a mà.',
+    '9 pacientes, uno por enfermedad: el ranking no está validado.': '9 pacients, un per malaltia: el rànquing no està validat.',
+    'MuscleMap no está validado en niños.': 'MuscleMap no està validat en nens.',
+    'Los umbrales se toman de un estándar externo y no están calibrados con datos propios.': 'Els llindars es prenen d\'un estàndard extern i no estan calibrats amb dades pròpies.',
+    'El lado L/R no está verificado: el informe no afirma lateralidad.': 'El costat E/D no està verificat: l\'informe no afirma lateralitat.',
+    'Los 5 signos no se miden (siempre null): las reglas que dependen de ellos no se evalúan.': 'Els 5 signes no es mesuren (sempre null): les regles que en depenen no s\'avaluen.',
+    'MuscleMap puede poner etiquetas de pierna en series de muslo y viceversa.': 'MuscleMap pot posar etiquetes de cama en sèries de cuixa i a la inversa.',
+    'Herramienta de apoyo en investigación. No es un diagnóstico. Los porcentajes son semicuantitativos (T1), no una fracción grasa Dixon. El tercer grupo es una mezcla músculo–grasa, no agua. Los grados siguen el estándar Perry L et al. Muscle magnetic resonance imaging involvement patterns in nemaline myopathies. Ann Clin Transl Neurol 2023. DOI 10.1002/acn3.51816. Tabla 1 \'Modified Mercuri score (MMS) description\'': 'Eina de suport en recerca. No és un diagnòstic. Els percentatges són semicuantitatius (T1), no una fracció de greix Dixon. El tercer grup és una barreja múscul–greix, no aigua. Els graus segueixen l\'estàndard Perry L et al. Muscle magnetic resonance imaging involvement patterns in nemaline myopathies. Ann Clin Transl Neurol 2023. DOI 10.1002/acn3.51816. Taula 1 \'Modified Mercuri score (MMS) description\'',
+    "0.10 es el margen de 'dudoso' de M5 (FACTOR_DUDOSO). Se satura en 0.30, el triple.": "0.10 és el marge de 'dubtós' de M5 (FACTOR_DUDOSO). Se satura a 0.30, el triple.",
+    '0.15 es el umbral que ya usa M4 para marcar la serie dudosa. 0.40 es la separación de la mejor serie probada (sma_blocs, 0.3987). Ambos arbitrarios fuera de eso.': '0.15 és el llindar que ja fa servir M4 per marcar la sèrie dubtosa. 0.40 és la separació de la millor sèrie provada (sma_blocs, 0.3987). Ambdós són arbitraris fora d\'això.',
+    "Herramienta de apoyo en investigación. No es un diagnóstico. Los porcentajes son semicuantitativos (T1), no una fracción grasa Dixon. El tercer grupo es una mezcla músculo–grasa, no agua. Los grados siguen el estándar Perry L et al. Muscle magnetic resonance imaging involvement patterns in nemaline myopathies. Ann Clin Transl Neurol 2023. DOI 10.1002/acn3.51816. Tabla 1 'Modified Mercuri score (MMS) description' y no están calibrados con datos propios. La segmentación no está validada en niños.": "Eina de suport en recerca. No és un diagnòstic. Els percentatges són semicuantitatius (T1), no una fracció de greix Dixon. El tercer grup és una barreja múscul–greix, no aigua. Els graus segueixen l'estàndard Perry L et al. Muscle magnetic resonance imaging involvement patterns in nemaline myopathies. Ann Clin Transl Neurol 2023. DOI 10.1002/acn3.51816. Taula 1 'Modified Mercuri score (MMS) description' i no estan calibrats amb dades pròpies. La segmentació no està validada en nens.",
+    'Ordenación cualitativa por concordancia con patrones publicados de RM muscular. Herramienta de apoyo; no sustituye la valoración clínica.': 'Ordenació qualitativa per concordança amb patrons publicats de RM muscular. Eina de suport; no substitueix la valoració clínica.',
+    'Índice de fiabilidad de la medición o de la conclusión, no probabilidad de enfermedad. No calibrado.': 'Índex de fiabilitat de la mesura o de la conclusió, no probabilitat de malaltia. No calibrat.',
+    'Cuanto más arriba en la clave de orden (P, X, D, S, E) está la primera diferencia con el siguiente nivel, más separado está el candidato.': 'Com més amunt a la clau d\'ordre (P, X, D, S, E) estigui la primera diferència amb el nivell següent, més separat està el candidat.',
+    'Mide cuántos de los dos cambios de umbral (-10 %, +10 %) cambian el grado.': 'Mesura quants dels dos canvis de llindar (-10 %, +10 %) canvien el grau.',
+    'Todos los pesos son decisiones del equipo, sin ajuste a datos. Ver CONFIANZA.md, análisis de sensibilidad.': 'Tots els pesos són decisions de l\'equip, sense ajust a dades. Veure CONFIANZA.md, anàlisi de sensibilitat.',
+    'Una segmentación remuestreada a la rejilla de la imagen pierde precisión en los bordes; 0.7 es arbitrario.': 'Una segmentació remostrejada a la graella de la imatge perd precisió a les vores; 0.7 és arbitrari.',
+    'dudosa = 0.4: una serie dudosa no puede dar confianza alta (techo efectivo 36 %). 0.4 es arbitrario.': 'dubtosa = 0.4: una sèrie dubtosa no pot donar confiança alta (sostre efectiu 36 %). 0.4 és arbitrari.',
+    'Con una sola serie y sin calibración no se justifica el 100 %. 90 es un techo arbitrario y documentado.': 'Amb una sola sèrie i sense calibratge no es justifica el 100 %. 90 és un sostre arbitrari i documentat.',
+    'Por debajo de 40 el nivel 1 del ranking se marca como confianza baja. Arbitrario.': 'Per sota de 40 el nivell 1 del rànquing es marca com a confiança baixa. Arbitrari.',
+    '200 vóxeles y 2 cortes son los mínimos de M3. 1000 vóxeles y 5 cortes se eligen como \'holgado\'; sin base empírica.': '200 vòxels i 2 talls són els mínims de M3. 1000 vòxels i 5 talls es trien com a \'folgat\'; sense base empírica.',
+    'valor a menos de un 10 % relativo de un corte': 'valor a menys d\'un 10 % relatiu d\'un tall',
+    'pct_grasa_erosion (si no hay, pct_grasa)': 'pct_grasa_erosion (si no n\'hi ha, pct_grasa)',
+    'menos de 2 músculos con >= 200 vóxeles en cortes contiguos': 'menys de 2 músculs amb >= 200 vòxels en talls contigus',
+    'no concluyente': 'no concloent',
+    'no evaluable (pocos_voxeles): sin índice': 'no avaluable (pocs_voxels): sense índex',
+    'no evaluable (region_rechazada): sin índice': 'no avaluable (regio_rebutjada): sense índex',
+    'sin criterios': 'sense criteris',
+    'sin ranking (no concluyente o sin datos): no hay conclusión que puntuar': 'sense rànquing (no concloent o sense dades): no hi ha conclusió que puntuar',
+    'Resultado del árbol no concluyente con los datos disponibles.': 'Resultat de l\'arbre no concloent amb les dades disponibles.',
+    'Regiones no cubiertas: pierna.': 'Regions no cobertes: cama.',
+    'Adductor Brevis': 'Adductor brevis', 'Adductor Longus': 'Adductor llarg', 'Adductor Magnus': 'Adductor major',
+    'Biceps Femoris Long Head': 'Bíceps femoral (cap llarg)', 'Biceps Femoris Short Head': 'Bíceps femoral (cap curt)',
+    'Gluteus Maximus': 'Glúteus major', 'Gluteus Medius': 'Glúteus mitjà', 'Gluteus Minimus': 'Glúteus menor',
+    'Obturator Externus': 'Obturador extern', 'Obturator Internus': 'Obturador intern', 'Rectus Femoris': 'Recte femoral',
+    'Tensor Fasciae Latae': 'Tensor de la fascia lata', 'Vastus Intermedius': 'Vast intermedi',
+    'Vastus Lateralis': 'Vast lateral', 'Vastus Medialis': 'Vast medial'
+  };
+  // Textos con cifras o listas variables.
+  var PIPE_RE = [
+    [/^Criterios sin evaluar: (\d+) de (\d+)\.$/, 'Criteris sense avaluar: $1 de $2.'],
+    [/^No concluyente: (\d+) de (\d+) músculos del árbol tienen grado \((\d+) afectados, grado ≥ 2\)\.$/, 'No concloent: $1 de $2 músculs de l\'arbre tenen grau ($3 afectats, grau ≥ 2).'],
+    [/^Faltan: (.+)\.$/, 'Falten: $1.'],
+    [/^dudosos: (\d+) de (\d+) \((\d+) %\)$/, 'dubtosos: $1 de $2 ($3 %)'],
+    [/^Los 5 signos \((.+)\) son null por diseño \(P5\): no se miden en esta versión\.$/, 'Els 5 signes ($1) són null per disseny (P5): no es mesuren en aquesta versió.'],
+    [/^Herramienta de apoyo en investigación\. No es un diagnóstico\./, null]
+  ];
+
+  // Traduce un texto del pipeline si estamos en catalán; si no, lo devuelve igual.
+  function TP(s) {
+    if (idioma !== 'ca' || typeof s !== 'string') return s;
+    if (Object.prototype.hasOwnProperty.call(PIPE_CA, s)) return PIPE_CA[s];
+    for (var i = 0; i < PIPE_RE.length; i++) {
+      var re = PIPE_RE[i][0], rep = PIPE_RE[i][1];
+      if (rep !== null && re.test(s)) return s.replace(re, rep);
+    }
+    return s;
+  }
+
+  window.MYO_I18N = { DICC: DICC, T: T, fijarIdioma: fijarIdioma, estadoTxt: estadoTxt, TP: TP, idioma: function () { return idioma; } };
 })();
